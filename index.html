@@ -1,9 +1,6 @@
 <!doctype html>
 <html lang="en">
 <head>
-<style data-omelette-injected>html,body{background:transparent}</style><script data-omelette-injected>(()=>{var j=["https://claude.ai","https://preview.claude.ai","https://eap-omelette.claude.ai"];var S=false;var m=30000;var h=3000;document.addEventListener("DOMContentLoaded",()=>{const Y=window.Babel;const X="om-src-id";if(Y&&Y.registerPlugin&&!(Y.availablePlugins&&Y.availablePlugins[X])){Y.registerPlugin(X,({types:$})=>({visitor:{JSXOpeningElement(L,Q){const J=L.node;if(J.name&&J.name.type==="JSXMemberExpression")return;for(let V=0;V<J.attributes.length;V++){const H=J.attributes[V];if(H.type==="JSXAttribute"&&H.name&&H.name.name==="data-om-id")return}const W=Q.file&&Q.file.opts&&Q.file.opts.filename||"?";const Z=J.loc&&J.loc.start;const z=`jsx:${W}:${J.start??0}:${Z?Z.line:0}:${Z?Z.column+1:0}`;J.attributes.push($.jsxAttribute($.jsxIdentifier("data-om-id"),$.stringLiteral(z)))}}}))}const D="om-text-extract";let A=false;if(S&&Y&&Y.registerPlugin&&!(Y.availablePlugins&&Y.availablePlugins[D])){const $=window.React;if($&&$.useSyncExternalStore&&$.createElement){A=true;const L={};const Q=new Set;let J=0;window.__omTextO=L;window.__omTextSet=(z)=>{for(const V in z){const H=z[V];if(H==null)delete L[V];else L[V]=H}J++;Q.forEach((V)=>V())};const W=(z)=>{Q.add(z);return()=>Q.delete(z)};const Z=()=>J;window.__OmT=function z(V){$.useSyncExternalStore(W,Z,Z);return $.createElement("span",{"data-om-text":V.i,className:"__om-t"},V.i in L?L[V.i]:V.children)};Y.registerPlugin(D,({types:z})=>{const V={style:1,script:1,noscript:1,textarea:1,title:1,option:1,text:1,tspan:1,textPath:1};const H={placeholder:1,alt:1,title:1,label:1,"aria-label":1,"aria-description":1,"aria-placeholder":1};const M=(F,q)=>z.logicalExpression("??",z.memberExpression(z.logicalExpression("||",z.memberExpression(z.identifier("window"),z.identifier("__omTextO")),z.objectExpression([])),z.stringLiteral(F),true),q);const E=(F)=>F.file&&F.file.opts&&F.file.opts.filename||"?";const B=(F)=>F.file&&F.file.code||"";const R=(F,q,N)=>{let k=false;const U=F.children.map((C)=>{if(C.type!=="JSXText")return C;if(C.start==null||C.end==null)return C;const K=N.slice(C.start,C.end);const u=K.length-K.trimStart().length;const y=K.length-K.trimEnd().length;if(u+y>=K.length)return C;const b=`txt:${q}:${C.start+u}:${C.end-y}`;k=true;return z.jsxElement(z.jsxOpeningElement(z.jsxIdentifier("__OmT"),[z.jsxAttribute(z.jsxIdentifier("i"),z.stringLiteral(b))],false),z.jsxClosingElement(z.jsxIdentifier("__OmT")),[C],false)});if(k)F.children=U};return{visitor:{JSXOpeningElement(F,q){const N=F.node;const k=E(q);const U={};for(let C=0;C<N.attributes.length;C++){const K=N.attributes[C];if(K.type!=="JSXAttribute"||!K.name)continue;const u=K.name.name;if(!H[u])continue;if(!K.value||K.value.type!=="StringLiteral")continue;if(K.value.start==null||K.value.end==null)continue;const y=`txt:${k}:${K.value.start}:${K.value.end}`;U[u]=y;K.value=z.jsxExpressionContainer(M(y,z.stringLiteral(K.value.value)))}if(Object.keys(U).length){N.attributes.push(z.jsxAttribute(z.jsxIdentifier("data-om-text-attrs"),z.stringLiteral(JSON.stringify(U))))}},JSXElement(F,q){const N=F.node;const k=N.openingElement;const U=k&&k.name&&k.name.name;if(U==="__OmT")return;if(typeof U==="string"&&V[U])return;R(N,E(q),B(q))},JSXFragment(F,q){R(F.node,E(q),B(q))}}}})}}const w=A?["transform-react-jsx-source",X,D]:["transform-react-jsx-source",X];document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach(($,L)=>{const Q=$.getAttribute("data-plugins")||"";const J=w.filter((W)=>Q.indexOf(W)<0);if(J.length){$.setAttribute("data-plugins",Q?`${Q},${J.join(",")}`:J.join(","))}if(!$.hasAttribute("data-filename")){$.setAttribute("data-filename",$.getAttribute("src")||`inline-${L}`)}})});var G=window.parent;if(G&&G!==window){const Y=(Q,J)=>{try{G.postMessage({__omelette_log:true,type:Q,data:J},"*")}catch{}};["log","warn","error"].forEach((Q)=>{const J=console[Q];console[Q]=(...W)=>{const Z=W.map((z)=>{try{return typeof z==="object"?JSON.stringify(z):String(z)}catch{try{return String(z)}catch{return"[unstringifiable]"}}}).join(" ");Y(Q,Z);J.apply(console,W)}});window.addEventListener("error",(Q)=>{const J=Q.target;if(J&&J!==window&&J.tagName){const W=J.src||J.href||"";Y("resource_error",`${J.tagName} failed to load: ${W}`)}else{Y("error",`${Q.message||"Unknown error"} at ${Q.filename||"?"}:${Q.lineno||0}:${Q.colno||0}`)}},true);window.addEventListener("unhandledrejection",(Q)=>{const J=Q.reason;const W=J instanceof Error?`${J.message} ${J.stack}`:String(J);Y("error",`Unhandled rejection: ${W}`)});const X=()=>{try{G.postMessage({type:"omelette:height",height:document.documentElement.scrollHeight},"*")}catch{}};if(document.readyState==="complete")X();else window.addEventListener("load",X);if(window.ResizeObserver)new ResizeObserver(X).observe(document.documentElement);const D={};let A=0;window.claude={complete(Q){return new Promise((J,W)=>{if(!j.length){W(new Error("claude.complete: no parent origin"));return}const Z=`c${++A}`;const z=()=>setTimeout(()=>{delete D[Z];W(new Error(`claude.complete: no data for ${m/1000}s`))},m);const V=z();D[Z]={resolve:J,reject:W,text:"",t:V,arm:z};try{for(const H of j){G.postMessage({__om_api:true,id:Z,body:Q},H)}}catch(H){clearTimeout(V);delete D[Z];W(H)}})}};const w={};let $=0;window.omelette={writeFile:(Q,J)=>new Promise((W,Z)=>{if(!j.length){W();return}const z=`f${++$}`;const V=setTimeout(()=>{delete w[z];W()},h);w[z]={resolve:W,reject:Z,t:V};try{for(const H of j){G.postMessage({__om_file:true,id:z,op:"write",path:Q,content:J},H)}}catch{clearTimeout(V);delete w[z];W()}})};const L=(Q)=>{try{return JSON.stringify(Q)}catch{return JSON.stringify(String(Q))}};window.addEventListener("message",(Q)=>{if(j.indexOf(Q.origin)<0)return;if(Q.source!==G)return;const J=Q.data;if(!J)return;if(J.__om_file_r){const z=w[J.id];if(!z)return;clearTimeout(z.t);delete w[J.id];if(J.ok)z.resolve();else z.reject(new Error(J.error||"write failed"));return}if(J.__om_api_r){const z=D[J.id];if(!z)return;if(J.error!=null){clearTimeout(z.t);delete D[J.id];z.reject(new Error(J.error));return}if(J.chunk!=null){clearTimeout(z.t);z.t=z.arm();z.text+=J.chunk;return}if(J.done){clearTimeout(z.t);delete D[J.id];z.resolve(J.text!=null?J.text:z.text);return}return}if(!J.__om_eval)return;const W=J;const Z=(z)=>{Q.source.postMessage({...z,__om_eval_r:1,id:W.id},Q.origin)};try{const z=(0,eval)(W.code);if(z&&typeof z.then==="function"){z.then((V)=>Z({ok:1,v:L(V)}),(V)=>Z({ok:0,e:String(V)}))}else{Z({ok:1,v:L(z)})}}catch(z){Z({ok:0,e:String(z)})}})}})();
-</script>
-
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Rob Gray Construction</title>
@@ -16,167 +13,264 @@
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 :root {
   --brand: #c96442; --brand-coral: #d97757;
-  --bg-parchment: #f5f4ed; --bg-ivory: #faf9f5; --bg-sand: #e8e6dc; --bg-white: #ffffff;
+  --bg-parchment: #f5f4ed; --bg-ivory: #faf9f5; --bg-sand: #e8e6dc;
   --bg-near-black: #141413; --bg-dark-surface: #30302e;
-  --fg-1: #141413; --fg-2: #5e5d59; --fg-3: #87867f; --fg-button: #4d4c48;
+  --fg-1: #141413; --fg-2: #5e5d59; --fg-3: #87867f;
   --fg-on-dark: #faf9f5; --fg-on-dark-2: #b0aea5;
   --border-cream: #f0eee6; --border-warm: #e8e6dc; --border-dark: #30302e;
   --ring-warm: #d1cfc5; --ring-deep: #c2c0b6;
-  --error: #b53333; --focus: #3898ec;
+  --focus: #3898ec;
   --font-serif: "Source Serif 4", Georgia, serif;
   --font-sans: "Inter", system-ui, -apple-system, Arial, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  /* Fluid spacing tokens — override in media queries */
+  --ph: clamp(16px, 4vw, 28px);
+  --sv: clamp(64px, 10vw, 120px);
+  --sv-sm: clamp(40px, 6vw, 80px);
 }
 html, body { background: var(--bg-parchment); color: var(--fg-1); margin: 0; }
-body {
-  font-family: var(--font-sans); font-size: 16px; line-height: 1.60;
-  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
-}
+body { font-family: var(--font-sans); font-size: 16px; line-height: 1.60; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 a { color: var(--fg-1); text-decoration: none; }
 *, *::before, *::after { box-sizing: border-box; }
 </style>
 <style>
-  body { margin: 0; }
   #root { min-height: 100vh; }
 
   /* ========== ANIMATIONS ========== */
-  @keyframes rgcFadeUp {
-    from { opacity: 0; transform: translateY(16px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes rgcFadeIn {
-    from { opacity: 0; }
-    to   { opacity: 1; }
-  }
-  @keyframes rgcZoomIn {
-    from { transform: scale(1.06); opacity: 0; }
-    to   { transform: scale(1);    opacity: 1; }
-  }
-  @keyframes rgcSlideRight {
-    from { transform: translateX(-12px); opacity: 0; }
-    to   { transform: translateX(0);     opacity: 1; }
-  }
-  @keyframes rgcRingPulse {
-    0%   { box-shadow: 0 0 0 0 rgba(201,100,66,0.45); }
-    100% { box-shadow: 0 0 0 14px rgba(201,100,66,0);  }
-  }
+  @keyframes rgcFadeUp   { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes rgcFadeIn   { from { opacity:0; }                             to { opacity:1; } }
+  @keyframes rgcZoomIn   { from { transform:scale(1.06); opacity:0; }      to { transform:scale(1); opacity:1; } }
+  @keyframes rgcRingPulse{ 0%{box-shadow:0 0 0 0 rgba(201,100,66,0.45);} 100%{box-shadow:0 0 0 14px rgba(201,100,66,0);} }
+  @keyframes rgcBob      { 0%,100%{transform:translateY(0);} 50%{transform:translateY(6px);} }
 
-  .rgc-fade-up   { opacity: 0; animation: rgcFadeUp 640ms cubic-bezier(0.32,0.72,0,1) forwards; }
-  .rgc-fade-in   { opacity: 0; animation: rgcFadeIn 640ms cubic-bezier(0.32,0.72,0,1) forwards; }
-  .rgc-zoom-in   { opacity: 0; animation: rgcZoomIn 1200ms cubic-bezier(0.32,0.72,0,1) forwards; }
-  .rgc-slide-r   { opacity: 0; animation: rgcSlideRight 480ms cubic-bezier(0.32,0.72,0,1) forwards; }
+  .rgc-fade-up { opacity:0; animation:rgcFadeUp  640ms cubic-bezier(0.32,0.72,0,1) forwards; }
+  .rgc-fade-in { opacity:0; animation:rgcFadeIn  640ms cubic-bezier(0.32,0.72,0,1) forwards; }
+  .rgc-zoom-in { opacity:0; animation:rgcZoomIn 1200ms cubic-bezier(0.32,0.72,0,1) forwards; }
+  .rgc-page    { animation:rgcFadeIn 320ms cubic-bezier(0.32,0.72,0,1); }
+  .rgc-hero-img{ animation:rgcZoomIn 1600ms cubic-bezier(0.32,0.72,0,1) forwards; }
+  .rgc-scroll-cue{ animation:rgcBob 2.4s cubic-bezier(0.32,0.72,0,1) infinite; }
 
-  /* Page-level cross-fade */
-  .rgc-page { animation: rgcFadeIn 320ms cubic-bezier(0.32,0.72,0,1); }
+  .rgc-cta-pill { transition:background 200ms cubic-bezier(0.32,0.72,0,1),box-shadow 200ms,transform 200ms; }
+  .rgc-cta-pill:hover  { background:#b85839; transform:translateY(-1px); }
+  .rgc-cta-pill:active { transform:translateY(0); box-shadow:inset 0 0 0 1px rgba(0,0,0,0.18); }
+  .rgc-cta-pill.rgc-pulse { animation:rgcRingPulse 1.6s cubic-bezier(0.32,0.72,0,1) infinite; }
 
-  /* Nav link underline grow */
-  .rgc-nav-link { position: relative; }
-  .rgc-nav-link::after {
-    content: ''; position: absolute; left: 0; right: 0; bottom: -8px;
-    height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left;
-    transition: transform 320ms cubic-bezier(0.32,0.72,0,1);
-  }
-  .rgc-nav-link:hover::after,
-  .rgc-nav-link[data-active="true"]::after { transform: scaleX(1); }
+  .rgc-nav-link { position:relative; }
+  .rgc-nav-link::after { content:''; position:absolute; left:0; right:0; bottom:-8px; height:1px; background:currentColor; transform:scaleX(0); transform-origin:left; transition:transform 320ms cubic-bezier(0.32,0.72,0,1); }
+  .rgc-nav-link:hover::after, .rgc-nav-link[data-active="true"]::after { transform:scaleX(1); }
 
-  /* Pill CTA pulse on hover */
-  .rgc-cta-pill { transition: background 200ms cubic-bezier(0.32,0.72,0,1),
-                              box-shadow 200ms cubic-bezier(0.32,0.72,0,1),
-                              transform 200ms cubic-bezier(0.32,0.72,0,1); }
-  .rgc-cta-pill:hover { background: #b85839; transform: translateY(-1px); }
-  .rgc-cta-pill:active { transform: translateY(0); box-shadow: inset 0 0 0 1px rgba(0,0,0,0.18); }
-  .rgc-cta-pill.rgc-pulse { animation: rgcRingPulse 1.6s cubic-bezier(0.32,0.72,0,1) infinite; }
+  .rgc-img-card { overflow:hidden; }
+  .rgc-img-card .rgc-img-card-img { transition:transform 480ms cubic-bezier(0.32,0.72,0,1); }
+  .rgc-img-card:hover .rgc-img-card-img { transform:scale(1.03); }
+  .rgc-img-card .rgc-img-card-veil { position:absolute; inset:0; background:rgba(201,100,66,0); transition:background 320ms cubic-bezier(0.32,0.72,0,1); }
+  .rgc-img-card:hover .rgc-img-card-veil { background:rgba(201,100,66,0.08); }
 
-  /* Image-card hover */
-  .rgc-img-card { overflow: hidden; }
-  .rgc-img-card .rgc-img-card-img { transition: transform 480ms cubic-bezier(0.32,0.72,0,1); }
-  .rgc-img-card:hover .rgc-img-card-img { transform: scale(1.03); }
-  .rgc-img-card .rgc-img-card-veil {
-    position: absolute; inset: 0; background: rgba(201,100,66,0); transition: background 320ms cubic-bezier(0.32,0.72,0,1);
-  }
-  .rgc-img-card:hover .rgc-img-card-veil { background: rgba(201,100,66,0.08); }
+  .rgc-service-card { transition:box-shadow 200ms cubic-bezier(0.32,0.72,0,1),background 200ms,transform 200ms; }
+  .rgc-service-card:hover { box-shadow:0 0 0 1px var(--ring-deep),0 4px 24px rgba(0,0,0,0.06); transform:translateY(-2px); }
+  .rgc-team-card { transition:box-shadow 200ms cubic-bezier(0.32,0.72,0,1),transform 200ms; }
+  .rgc-team-card:hover { box-shadow:0 0 0 1px var(--ring-deep),0 4px 24px rgba(0,0,0,0.06); transform:translateY(-2px); }
+  .rgc-step-num { transition:color 320ms cubic-bezier(0.32,0.72,0,1); }
+  .rgc-step:hover .rgc-step-num { color:var(--brand); }
 
-  /* Slow zoom on hero photo */
-  .rgc-hero-img { animation: rgcZoomIn 1600ms cubic-bezier(0.32,0.72,0,1) forwards; }
-
-  /* Scroll-cue bob */
-  @keyframes rgcBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
-  .rgc-scroll-cue { animation: rgcBob 2.4s cubic-bezier(0.32,0.72,0,1) infinite; }
-
-  /* Service card hover */
-  .rgc-service-card { transition: box-shadow 200ms cubic-bezier(0.32,0.72,0,1),
-                                  background 200ms cubic-bezier(0.32,0.72,0,1),
-                                  transform 200ms cubic-bezier(0.32,0.72,0,1); }
-  .rgc-service-card:hover {
-    box-shadow: 0 0 0 1px var(--ring-deep), 0 4px 24px rgba(0,0,0,0.06);
-    transform: translateY(-2px);
-  }
-
-  /* Team card hover */
-  .rgc-team-card { transition: box-shadow 200ms cubic-bezier(0.32,0.72,0,1), transform 200ms cubic-bezier(0.32,0.72,0,1); }
-  .rgc-team-card:hover { box-shadow: 0 0 0 1px var(--ring-deep), 0 4px 24px rgba(0,0,0,0.06); transform: translateY(-2px); }
-
-  /* Process step number gentle scale */
-  .rgc-step-num { transition: color 320ms cubic-bezier(0.32,0.72,0,1); }
-  .rgc-step:hover .rgc-step-num { color: var(--brand); }
-
-  /* Inputs */
   .rgc-input {
-    width: 100%; box-sizing: border-box;
-    font-family: var(--font-sans); font-size: 16px; color: var(--fg-1);
-    background: var(--bg-parchment); border: 1px solid var(--border-warm);
-    border-radius: 12px; padding: 12px 14px; outline: none;
-    transition: border-color 200ms cubic-bezier(0.32,0.72,0,1),
-                box-shadow 200ms cubic-bezier(0.32,0.72,0,1);
+    width:100%; box-sizing:border-box;
+    font-family:var(--font-sans); font-size:16px; color:var(--fg-1);
+    background:var(--bg-parchment); border:1px solid var(--border-warm);
+    border-radius:12px; padding:12px 14px; outline:none;
+    transition:border-color 200ms cubic-bezier(0.32,0.72,0,1),box-shadow 200ms;
   }
-  .rgc-input:focus { border-color: var(--focus); box-shadow: 0 0 0 3px rgba(56,152,236,0.18); }
+  .rgc-input:focus { border-color:var(--focus); box-shadow:0 0 0 3px rgba(56,152,236,0.18); }
 
-  /* Photo placeholder pattern (used on every "insert photo here" slot) */
   .rgc-photo {
-    position: relative; overflow: hidden;
-    background:
-      linear-gradient(135deg, rgba(20,20,19,0.04) 25%, transparent 25%) 0 0/24px 24px,
-      linear-gradient(225deg, rgba(20,20,19,0.04) 25%, transparent 25%) 0 0/24px 24px,
-      linear-gradient(180deg, var(--bg-sand), #d6d3c3);
+    position:relative; overflow:hidden;
+    background: linear-gradient(135deg,rgba(20,20,19,0.04) 25%,transparent 25%) 0 0/24px 24px,
+                linear-gradient(225deg,rgba(20,20,19,0.04) 25%,transparent 25%) 0 0/24px 24px,
+                linear-gradient(180deg,var(--bg-sand),#d6d3c3);
   }
-  .rgc-photo-tag {
-    position: absolute; top: 14px; left: 14px;
-    font-family: var(--font-sans); font-size: 10px; letter-spacing: 0.5px;
-    text-transform: uppercase; color: var(--fg-on-dark);
-    background: rgba(20,20,19,0.62); padding: 6px 10px; border-radius: 999px;
-  }
-  .rgc-photo-tag.rgc-photo-tag-light {
-    background: rgba(245,244,237,0.92); color: var(--fg-1);
+  .rgc-photo-tag { position:absolute; top:14px; left:14px; font-family:var(--font-sans); font-size:10px; letter-spacing:0.5px; text-transform:uppercase; color:var(--fg-on-dark); background:rgba(20,20,19,0.62); padding:6px 10px; border-radius:999px; }
+  .rgc-photo-tag.rgc-photo-tag-light { background:rgba(245,244,237,0.92); color:var(--fg-1); }
+
+  .rgc-stagger > * { opacity:0; animation:rgcFadeUp 640ms cubic-bezier(0.32,0.72,0,1) forwards; }
+  .rgc-stagger > *:nth-child(1) { animation-delay:60ms; }
+  .rgc-stagger > *:nth-child(2) { animation-delay:140ms; }
+  .rgc-stagger > *:nth-child(3) { animation-delay:220ms; }
+  .rgc-stagger > *:nth-child(4) { animation-delay:300ms; }
+  .rgc-stagger > *:nth-child(5) { animation-delay:380ms; }
+  .rgc-stagger > *:nth-child(6) { animation-delay:460ms; }
+  .rgc-stagger > *:nth-child(7) { animation-delay:540ms; }
+  .rgc-stagger > *:nth-child(8) { animation-delay:620ms; }
+
+  .rgc-reveal { opacity:0; transform:translateY(20px); transition:opacity 640ms cubic-bezier(0.32,0.72,0,1),transform 640ms cubic-bezier(0.32,0.72,0,1); }
+  .rgc-reveal.rgc-reveal-on { opacity:1; transform:translateY(0); }
+
+  .rgc-overline { font-family:var(--font-sans); font-size:10px; letter-spacing:0.5px; text-transform:uppercase; color:var(--fg-3); }
+
+  /* =====================================================================
+     RESPONSIVE LAYOUT SYSTEM
+     All grids live here — media queries can override them.
+     Inline styles are used ONLY for colors, non-layout properties.
+  ====================================================================== */
+
+  /* Grid classes */
+  .rgc-g4      { display:grid; grid-template-columns:repeat(4,1fr); gap:clamp(12px,2vw,16px); }
+  .rgc-g3      { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(16px,2vw,24px); }
+  .rgc-g2      { display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(16px,3vw,24px); }
+  .rgc-g-hero  { display:grid; grid-template-columns:1.1fr 0.9fr;   gap:clamp(32px,5vw,64px); align-items:end; }
+  .rgc-g-meet  { display:grid; grid-template-columns:1fr 1fr;       gap:clamp(40px,6vw,80px); align-items:start; }
+  .rgc-g-ctc   { display:grid; grid-template-columns:1fr 1.2fr;     gap:clamp(32px,5vw,64px); }
+  .rgc-g-foot  { display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:clamp(24px,4vw,48px); }
+  .rgc-g-feat  { display:grid; grid-template-columns:1fr 1fr;        gap:24px; }
+  .rgc-g-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:32px; }
+  .rgc-g-step  { display:grid; grid-template-columns:120px 60px 1fr; gap:32px; }
+  .rgc-g-photos{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .rgc-g-subcta{ display:grid; grid-template-columns:1.4fr auto;    gap:48px; align-items:center; }
+
+  /* Section padding — uses fluid tokens */
+  .rgc-sec      { padding:var(--sv) var(--ph); }
+  .rgc-sec-sm   { padding:var(--sv-sm) var(--ph); }
+  .rgc-sec-hero { padding:clamp(100px,15vw,160px) var(--ph) var(--sv-sm); }
+  .rgc-sec-stats{
+    border-top:1px solid var(--border-cream);
+    border-bottom:1px solid var(--border-cream);
+    padding:clamp(40px,6vw,64px) var(--ph);
   }
 
-  /* Stagger helpers */
-  .rgc-stagger > * { opacity: 0; animation: rgcFadeUp 640ms cubic-bezier(0.32,0.72,0,1) forwards; }
-  .rgc-stagger > *:nth-child(1) { animation-delay: 60ms; }
-  .rgc-stagger > *:nth-child(2) { animation-delay: 140ms; }
-  .rgc-stagger > *:nth-child(3) { animation-delay: 220ms; }
-  .rgc-stagger > *:nth-child(4) { animation-delay: 300ms; }
-  .rgc-stagger > *:nth-child(5) { animation-delay: 380ms; }
-  .rgc-stagger > *:nth-child(6) { animation-delay: 460ms; }
-  .rgc-stagger > *:nth-child(7) { animation-delay: 540ms; }
-  .rgc-stagger > *:nth-child(8) { animation-delay: 620ms; }
+  /* Containers */
+  .rgc-wrap    { max-width:1280px; margin:0 auto; }
+  .rgc-wrap-md { max-width:1080px; margin:0 auto; }
+  .rgc-wrap-sm { max-width:880px;  margin:0 auto; }
+  .rgc-wrap-xs { max-width:760px;  margin:0 auto; }
 
-  /* Reveal-on-scroll */
-  .rgc-reveal { opacity: 0; transform: translateY(20px); transition: opacity 640ms cubic-bezier(0.32,0.72,0,1), transform 640ms cubic-bezier(0.32,0.72,0,1); }
-  .rgc-reveal.rgc-reveal-on { opacity: 1; transform: translateY(0); }
+  /* =====================================================================
+     HAMBURGER + MOBILE MENU
+  ====================================================================== */
+  .rgc-nav-links { display:flex; align-items:center; gap:36px; }
+
+  .rgc-burger {
+    display:none;
+    background:none; border:0; cursor:pointer; padding:0;
+    width:44px; height:44px;
+    flex-direction:column; align-items:center; justify-content:center; gap:5.5px;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .rgc-burger-bar {
+    display:block; width:22px; height:1.5px; background:currentColor; border-radius:1px;
+    transition:transform 280ms cubic-bezier(0.32,0.72,0,1), opacity 200ms;
+    transform-origin:center;
+  }
+  .rgc-burger[aria-expanded="true"] .rgc-burger-bar:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+  .rgc-burger[aria-expanded="true"] .rgc-burger-bar:nth-child(2) { opacity:0; }
+  .rgc-burger[aria-expanded="true"] .rgc-burger-bar:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+
+  .rgc-mmenu {
+    position:fixed; inset:0; z-index:48;
+    background:var(--bg-parchment);
+    display:flex; flex-direction:column;
+    padding:80px var(--ph) 48px;
+    transform:translateX(101%);
+    transition:transform 360ms cubic-bezier(0.32,0.72,0,1);
+    overflow-y:auto; -webkit-overflow-scrolling:touch;
+  }
+  .rgc-mmenu.rgc-open { transform:translateX(0); }
+
+  .rgc-mlink {
+    font-family:var(--font-serif); font-weight:500;
+    font-size:clamp(26px,7vw,42px); line-height:1.15; color:var(--fg-1);
+    background:none; border:0; border-bottom:1px solid var(--border-cream);
+    padding:20px 0; text-align:left; width:100%; cursor:pointer;
+    min-height:44px; display:flex; align-items:center;
+    transition:color 160ms; -webkit-tap-highlight-color:transparent;
+  }
+  .rgc-mlink:first-of-type { border-top:1px solid var(--border-cream); }
+  .rgc-mlink:active { color:var(--brand); }
+
+  .rgc-mcontact {
+    margin-top:28px; align-self:flex-start;
+    font-family:var(--font-sans); font-weight:500; font-size:16px;
+    background:var(--brand); color:var(--fg-on-dark); border:0;
+    padding:16px 24px; border-radius:999px; cursor:pointer; min-height:44px;
+    display:inline-flex; align-items:center; gap:8px;
+    -webkit-tap-highlight-color:transparent;
+  }
+
+  /* =====================================================================
+     PREFERS-REDUCED-MOTION
+  ====================================================================== */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration:0.01ms !important;
+      animation-iteration-count:1 !important;
+      transition-duration:0.01ms !important;
+    }
+    .rgc-reveal { opacity:1 !important; transform:none !important; transition:none !important; }
+    .rgc-stagger > * { opacity:1 !important; }
+    .rgc-fade-up, .rgc-fade-in, .rgc-zoom-in, .rgc-page,
+    .rgc-hero-img, .rgc-scroll-cue { animation:none !important; opacity:1 !important; }
+  }
+
+  /* =====================================================================
+     BREAKPOINTS
+  ====================================================================== */
+
+  /* ≤ 1024px — iPad Pro 12.9", Surface Pro */
+  @media (max-width: 1024px) {
+    .rgc-g4      { grid-template-columns:repeat(2,1fr); }
+    .rgc-g-stats { grid-template-columns:repeat(2,1fr); gap:24px; }
+    .rgc-g-foot  { grid-template-columns:1fr 1fr; row-gap:40px; }
+  }
+
+  /* ≤ 834px — iPad Air, iPad Pro 11" */
+  @media (max-width: 834px) {
+    .rgc-g-hero  { grid-template-columns:1fr; }
+    .rgc-g-ctc   { grid-template-columns:1fr; }
+    .rgc-g3      { grid-template-columns:repeat(2,1fr); }
+  }
+
+  /* ≤ 768px — iPad Mini, all phones */
+  @media (max-width: 768px) {
+    .rgc-nav-links { display:none; }
+    .rgc-burger    { display:flex; }
+
+    .rgc-g4        { grid-template-columns:repeat(2,1fr); }
+    .rgc-g3        { grid-template-columns:1fr; }
+    .rgc-g2        { grid-template-columns:1fr; }
+    .rgc-g-hero    { grid-template-columns:1fr; }
+    .rgc-g-meet    { grid-template-columns:1fr; }
+    .rgc-g-ctc     { grid-template-columns:1fr; }
+    .rgc-g-feat    { grid-template-columns:1fr; }
+    .rgc-g-photos  { grid-template-columns:repeat(2,1fr); }
+    .rgc-g-subcta  { grid-template-columns:1fr; justify-items:start; gap:24px; }
+    .rgc-g-step    { grid-template-columns:72px 1fr; gap:20px; }
+    .rgc-g-foot    { grid-template-columns:1fr 1fr; }
+    .rgc-step-icon { display:none !important; }
+    .rgc-foot-bot  { flex-direction:column !important; gap:8px !important; text-align:center; }
+  }
+
+  /* ≤ 480px — small phones */
+  @media (max-width: 480px) {
+    .rgc-g3        { grid-template-columns:1fr; }
+    .rgc-g-photos  { grid-template-columns:1fr; }
+    .rgc-g-foot    { grid-template-columns:1fr 1fr; }
+    .rgc-g-stats   { grid-template-columns:repeat(2,1fr); gap:20px; }
+  }
+
+  /* ≤ 360px — iPhone SE, small Android */
+  @media (max-width: 360px) {
+    .rgc-g4   { grid-template-columns:1fr; }
+    .rgc-g-foot{ grid-template-columns:1fr; }
+  }
 </style>
 </head>
 <body>
 <div id="root"></div>
 
 <script type="text/babel" data-presets="react">
-// ============================================================================
-// Rob Gray Construction — shared components
-// ============================================================================
 const { useState, useEffect, useRef } = React;
 
-// --------------------------------------------------------------------- Nav ---
+// ============================================================== NAV =========
 function Nav({ onNavigate, current, transparent }) {
   const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -185,132 +279,115 @@ function Nav({ onNavigate, current, transparent }) {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  // Lock body scroll when menu is open
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [menuOpen]);
+
   const links = [
     { id: 'team',      label: 'Meet the team' },
     { id: 'portfolio', label: 'Portfolio' },
     { id: 'process',   label: 'Design process' },
   ];
 
-  // Floating-over-hero on home; solid parchment elsewhere or after scroll
-  const isFloating = transparent && !scrolled;
+  const go = (id) => { setMenuOpen(false); onNavigate(id); };
+  const isFloating = transparent && !scrolled && !menuOpen;
 
   return (
-    <nav style={{
-      position: 'fixed', top: 0, left: 0, right: 0, zIndex: 50,
-      background: isFloating ? 'rgba(20,20,19,0.32)' : 'var(--bg-parchment)',
-      borderBottom: isFloating ? '1px solid rgba(245,244,237,0.10)' : '1px solid var(--border-cream)',
-      backdropFilter: isFloating ? 'blur(2px)' : 'none',
-      transition: 'background 320ms cubic-bezier(0.32,0.72,0,1), border-color 320ms cubic-bezier(0.32,0.72,0,1)',
-    }}>
-      <div style={{
-        maxWidth: 1280, margin: '0 auto',
-        display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-        padding: '18px 28px',
+    <>
+      <nav style={{
+        position:'fixed', top:0, left:0, right:0, zIndex:50,
+        background: isFloating ? 'rgba(20,20,19,0.32)' : 'var(--bg-parchment)',
+        borderBottom: isFloating ? '1px solid rgba(245,244,237,0.10)' : '1px solid var(--border-cream)',
+        backdropFilter: isFloating ? 'blur(2px)' : 'none',
+        transition:'background 320ms cubic-bezier(0.32,0.72,0,1),border-color 320ms',
       }}>
-        {/* Wordmark */}
-        <a onClick={() => onNavigate('home')} style={{
-          cursor: 'pointer', textDecoration: 'none',
-          fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 22,
-          color: isFloating ? 'var(--fg-on-dark)' : 'var(--fg-1)',
-          letterSpacing: '-0.005em', lineHeight: 1.10,
-          display: 'flex', flexDirection: 'column',
-          transition: 'color 320ms cubic-bezier(0.32,0.72,0,1)',
-        }}>
-          <span>Rob Gray</span>
-          <span style={{
-            fontSize: 12, letterSpacing: 0.5, textTransform: 'uppercase',
-            fontFamily: 'var(--font-sans)', fontWeight: 500,
-            color: isFloating ? 'rgba(245,244,237,0.72)' : 'var(--fg-3)',
-          }}>Construction · est. 2001</span>
-        </a>
+        <div style={{ maxWidth:1280, margin:'0 auto', display:'flex', alignItems:'center', justifyContent:'space-between', padding:'18px var(--ph)' }}>
 
-        {/* Links + Contact pill */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: 36 }}>
-          {links.map(l => (
-            <a key={l.id}
-               className="rgc-nav-link"
-               data-active={current === l.id ? 'true' : 'false'}
-               onClick={() => onNavigate(l.id)}
-               style={{
-                 cursor: 'pointer',
-                 fontFamily: 'var(--font-sans)', fontSize: 14, fontWeight: 500,
-                 letterSpacing: 0.3,
-                 color: isFloating
-                   ? (current === l.id ? 'var(--fg-on-dark)' : 'rgba(245,244,237,0.78)')
-                   : (current === l.id ? 'var(--fg-1)' : 'var(--fg-2)'),
-                 textDecoration: 'none',
-                 transition: 'color 200ms cubic-bezier(0.32,0.72,0,1)',
-               }}
-            >{l.label}</a>
-          ))}
-          <button
-            className="rgc-cta-pill"
-            onClick={() => onNavigate('contact')}
-            style={{
-              fontFamily: 'var(--font-sans)', fontWeight: 500, fontSize: 14,
-              letterSpacing: 0.3,
-              background: 'var(--brand)', color: 'var(--fg-on-dark)',
-              border: 0, padding: '10px 18px', borderRadius: 999,
-              boxShadow: '0 0 0 1px var(--brand)', cursor: 'pointer',
-              display: 'inline-flex', alignItems: 'center', gap: 8,
-            }}>
-            Contact
-            <i data-lucide="arrow-right" style={{ width: 14, height: 14 }}></i>
+          {/* Wordmark */}
+          <a onClick={() => go('home')} style={{
+            cursor:'pointer', fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(18px,2.5vw,22px)',
+            color: isFloating ? 'var(--fg-on-dark)' : 'var(--fg-1)',
+            letterSpacing:'-0.005em', lineHeight:1.10, display:'flex', flexDirection:'column',
+            transition:'color 320ms cubic-bezier(0.32,0.72,0,1)',
+          }}>
+            <span>Rob Gray</span>
+            <span style={{ fontSize:12, letterSpacing:0.5, textTransform:'uppercase', fontFamily:'var(--font-sans)', fontWeight:500, color: isFloating ? 'rgba(245,244,237,0.72)' : 'var(--fg-3)' }}>Construction · est. 2001</span>
+          </a>
+
+          {/* Desktop links */}
+          <div className="rgc-nav-links">
+            {links.map(l => (
+              <a key={l.id} className="rgc-nav-link" data-active={current === l.id ? 'true' : 'false'}
+                 onClick={() => go(l.id)}
+                 style={{
+                   cursor:'pointer', fontFamily:'var(--font-sans)', fontSize:14, fontWeight:500, letterSpacing:0.3,
+                   color: isFloating ? (current === l.id ? 'var(--fg-on-dark)' : 'rgba(245,244,237,0.78)') : (current === l.id ? 'var(--fg-1)' : 'var(--fg-2)'),
+                   transition:'color 200ms',
+                 }}
+              >{l.label}</a>
+            ))}
+            <button className="rgc-cta-pill" onClick={() => go('contact')}
+              style={{ fontFamily:'var(--font-sans)', fontWeight:500, fontSize:14, letterSpacing:0.3, background:'var(--brand)', color:'var(--fg-on-dark)', border:0, padding:'10px 18px', borderRadius:999, boxShadow:'0 0 0 1px var(--brand)', cursor:'pointer', display:'inline-flex', alignItems:'center', gap:8, minHeight:44 }}>
+              Contact
+              <i data-lucide="arrow-right" style={{ width:14, height:14 }}></i>
+            </button>
+          </div>
+
+          {/* Hamburger */}
+          <button className="rgc-burger" aria-expanded={menuOpen ? 'true' : 'false'} aria-label="Open menu"
+            onClick={() => setMenuOpen(o => !o)}
+            style={{ color: isFloating ? 'var(--fg-on-dark)' : 'var(--fg-1)' }}>
+            <span className="rgc-burger-bar"></span>
+            <span className="rgc-burger-bar"></span>
+            <span className="rgc-burger-bar"></span>
           </button>
         </div>
+      </nav>
+
+      {/* Mobile full-screen menu */}
+      <div className={'rgc-mmenu' + (menuOpen ? ' rgc-open' : '')} aria-hidden={!menuOpen}>
+        {links.map(l => (
+          <button key={l.id} className="rgc-mlink" onClick={() => go(l.id)}>{l.label}</button>
+        ))}
+        <button className="rgc-mcontact" onClick={() => go('contact')}>
+          Contact Rob
+          <i data-lucide="arrow-right" style={{ width:16, height:16 }}></i>
+        </button>
+        <div style={{ marginTop:40, fontFamily:'var(--font-sans)', fontSize:13, color:'var(--fg-3)', lineHeight:1.70 }}>
+          951.659.3307<br/>rob@robgrayconstruction.com<br/>Idyllwild, CA · Lic. B586585
+        </div>
       </div>
-    </nav>
+    </>
   );
 }
 
-// ------------------------------------------------------------------ Footer ---
+// ============================================================ FOOTER =========
 function Footer({ onNavigate }) {
   return (
-    <footer style={{ background: 'var(--bg-near-black)', color: 'var(--fg-on-dark-2)', padding: '72px 28px 32px' }}>
-      <div style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '1.4fr 1fr 1fr 1fr', gap: 48 }}>
+    <footer style={{ background:'var(--bg-near-black)', color:'var(--fg-on-dark-2)', padding:'clamp(48px,8vw,72px) var(--ph) 32px' }}>
+      <div className="rgc-wrap rgc-g-foot">
         <div>
-          <div style={{
-            fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 30,
-            color: 'var(--fg-on-dark)', lineHeight: 1.10,
-          }}>Rob Gray<br/>Construction</div>
-          <div style={{ height: 1, background: 'var(--brand)', width: 60, margin: '14px 0 18px' }}></div>
-          <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--fg-on-dark-2)', lineHeight: 1.60 }}>
-            Idyllwild, California.<br/>Built carefully since 2001.
-          </div>
-          <div style={{ marginTop: 28, fontFamily: 'var(--font-sans)', fontSize: 12, letterSpacing: 0.12, color: 'var(--fg-3)' }}>
-            Lic. B586585
-          </div>
+          <div style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(22px,3vw,30px)', color:'var(--fg-on-dark)', lineHeight:1.10 }}>Rob Gray<br/>Construction</div>
+          <div style={{ height:1, background:'var(--brand)', width:60, margin:'14px 0 18px' }}></div>
+          <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--fg-on-dark-2)', lineHeight:1.60 }}>Idyllwild, California.<br/>Built carefully since 2001.</div>
+          <div style={{ marginTop:28, fontFamily:'var(--font-sans)', fontSize:12, letterSpacing:0.12, color:'var(--fg-3)' }}>Lic. B586585</div>
         </div>
-
         <FooterCol title="Visit" links={[
-          { label: 'Home',           page: 'home' },
-          { label: 'Meet the team',  page: 'team' },
-          { label: 'Portfolio',      page: 'portfolio' },
-          { label: 'Design process', page: 'process' },
-          { label: 'Contact',        page: 'contact' },
+          { label:'Home',           page:'home' },
+          { label:'Meet the team',  page:'team' },
+          { label:'Portfolio',      page:'portfolio' },
+          { label:'Design process', page:'process' },
+          { label:'Contact',        page:'contact' },
         ]} onNavigate={onNavigate}/>
-
-        <FooterCol title="Build" links={[
-          { label: 'Custom homes' }, { label: 'New construction' },
-          { label: 'Commercial' }, { label: 'Stonework' },
-        ]}/>
-        <FooterCol title="Spaces" links={[
-          { label: 'Kitchens' }, { label: 'Bathrooms' },
-          { label: 'Outdoor & decking' }, { label: 'Details' },
-        ]}/>
+        <FooterCol title="Build"  links={[{ label:'Custom homes' },{ label:'New construction' },{ label:'Commercial' },{ label:'Stonework' }]}/>
+        <FooterCol title="Spaces" links={[{ label:'Kitchens' },{ label:'Bathrooms' },{ label:'Outdoor & decking' },{ label:'Details' }]}/>
       </div>
 
-      <div style={{
-        maxWidth: 1280, margin: '56px auto 0',
-        borderTop: '1px solid var(--border-dark)', paddingTop: 24,
-        display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 24, flexWrap: 'wrap',
-      }}>
-        <div style={{ fontFamily: 'var(--font-sans)', fontSize: 12, letterSpacing: 0.12, color: 'var(--fg-3)' }}>
-          © 2026 Rob Gray Construction · PO Box 3227, Idyllwild, CA 92549
-        </div>
-        <div style={{ fontFamily: 'var(--font-sans)', fontSize: 12, color: 'var(--fg-3)' }}>
-          951.659.3307 · rob@robgrayconstruction.com
-        </div>
+      <div className="rgc-wrap rgc-foot-bot" style={{ marginTop:56, borderTop:'1px solid var(--border-dark)', paddingTop:24, display:'flex', justifyContent:'space-between', alignItems:'center', gap:16, flexWrap:'wrap' }}>
+        <div style={{ fontFamily:'var(--font-sans)', fontSize:12, letterSpacing:0.12, color:'var(--fg-3)' }}>© 2026 Rob Gray Construction · PO Box 3227, Idyllwild, CA 92549</div>
+        <div style={{ fontFamily:'var(--font-sans)', fontSize:12, color:'var(--fg-3)' }}>951.659.3307 · rob@robgrayconstruction.com</div>
       </div>
     </footer>
   );
@@ -319,19 +396,13 @@ function Footer({ onNavigate }) {
 function FooterCol({ title, links, onNavigate }) {
   return (
     <div>
-      <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 16 }}>{title}</div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+      <div className="rgc-overline" style={{ marginBottom:16 }}>{title}</div>
+      <div style={{ display:'flex', flexDirection:'column', gap:10 }}>
         {links.map(l => (
-          <a key={l.label}
-             onClick={() => l.page && onNavigate && onNavigate(l.page)}
-             style={{
-               fontFamily: 'var(--font-sans)', fontSize: 14,
-               color: 'var(--fg-on-dark-2)', textDecoration: 'none',
-               cursor: l.page ? 'pointer' : 'default',
-               transition: 'color 200ms cubic-bezier(0.32,0.72,0,1)',
-             }}
-             onMouseEnter={e => e.currentTarget.style.color = 'var(--brand-coral)'}
-             onMouseLeave={e => e.currentTarget.style.color = 'var(--fg-on-dark-2)'}
+          <a key={l.label} onClick={() => l.page && onNavigate && onNavigate(l.page)}
+             style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--fg-on-dark-2)', cursor: l.page ? 'pointer' : 'default', transition:'color 200ms', minHeight:44, display:'flex', alignItems:'center' }}
+             onMouseEnter={e => e.currentTarget.style.color='var(--brand-coral)'}
+             onMouseLeave={e => e.currentTarget.style.color='var(--fg-on-dark-2)'}
           >{l.label}</a>
         ))}
       </div>
@@ -339,121 +410,66 @@ function FooterCol({ title, links, onNavigate }) {
   );
 }
 
-// ----------------------------------------------------- Photo component ---
+// ============================================================== PHOTO ========
 function Photo({ src, label, caption, height, aspect, light, style, children }) {
   return (
-    <div className="rgc-photo rgc-img-card" style={{
-      position: 'relative', borderRadius: 16,
-      ...(aspect ? { aspectRatio: aspect } : {}),
-      ...(height ? { height } : {}),
-      ...style,
-    }}>
+    <div className="rgc-photo rgc-img-card" style={{ position:'relative', borderRadius:16, ...(aspect ? { aspectRatio:aspect } : {}), ...(height ? { height } : {}), ...style }}>
       {src ? (
-        <img src={src} alt={caption || label || ''} className="rgc-img-card-img" style={{
-          position: 'absolute', inset: 0, width: '100%', height: '100%',
-          objectFit: 'cover', objectPosition: 'center',
-        }}/>
+        <img src={src} alt={caption || label || ''} className="rgc-img-card-img" style={{ position:'absolute', inset:0, width:'100%', height:'100%', objectFit:'cover', objectPosition:'center' }}/>
       ) : (
         <>
-          <div className="rgc-img-card-img" style={{
-            position: 'absolute', inset: 0,
-            background: light
-              ? 'linear-gradient(135deg, #ece9dc 0%, #d6d2c1 100%)'
-              : 'linear-gradient(135deg, #2a2a28 0%, #141413 100%)',
-          }}></div>
-          <div style={{
-            position: 'absolute', inset: 0,
-            background: 'repeating-linear-gradient(45deg, transparent 0 10px, rgba(20,20,19,0.035) 10px 11px)',
-            mixBlendMode: 'multiply',
-          }}></div>
+          <div className="rgc-img-card-img" style={{ position:'absolute', inset:0, background: light ? 'linear-gradient(135deg,#ece9dc 0%,#d6d2c1 100%)' : 'linear-gradient(135deg,#2a2a28 0%,#141413 100%)' }}></div>
+          <div style={{ position:'absolute', inset:0, background:'repeating-linear-gradient(45deg,transparent 0 10px,rgba(20,20,19,0.035) 10px 11px)', mixBlendMode:'multiply' }}></div>
           <div className={`rgc-photo-tag ${light ? 'rgc-photo-tag-light' : ''}`}>{label || 'Photo'}</div>
         </>
       )}
       <div className="rgc-img-card-veil"></div>
-      {caption && (
-        <div style={{
-          position: 'absolute', left: 16, right: 16, bottom: 14,
-          fontFamily: 'var(--font-serif)', fontSize: 17,
-          color: light ? 'var(--fg-1)' : 'var(--fg-on-dark)',
-        }}>{caption}</div>
-      )}
+      {caption && <div style={{ position:'absolute', left:16, right:16, bottom:14, fontFamily:'var(--font-serif)', fontSize:'clamp(14px,2vw,17px)', color: light ? 'var(--fg-1)' : 'var(--fg-on-dark)' }}>{caption}</div>}
       {children}
     </div>
   );
 }
 
-// ---------------------------------------------------- Reveal-on-scroll ----
+// ========================================================== REVEAL ===========
 function Reveal({ children, delay = 0, as: As = 'div', style }) {
   const ref = useRef(null);
   const [on, setOn] = useState(false);
   useEffect(() => {
     const el = ref.current; if (!el) return;
-    const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { setOn(true); io.disconnect(); }
-    }, { threshold: 0.15 });
+    const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setOn(true); io.disconnect(); } }, { threshold:0.12 });
     io.observe(el);
     return () => io.disconnect();
   }, []);
-  return (
-    <As ref={ref}
-        className={'rgc-reveal' + (on ? ' rgc-reveal-on' : '')}
-        style={{ transitionDelay: delay + 'ms', ...style }}>
-      {children}
-    </As>
-  );
+  return <As ref={ref} className={'rgc-reveal'+(on?' rgc-reveal-on':'')} style={{ transitionDelay:delay+'ms', ...style }}>{children}</As>;
 }
 
-// --------------------------------------------------- Section header ----
+// ======================================================= SECTION HEADER ======
 function SectionHeader({ overline, title, body, dark, align = 'left' }) {
   return (
-    <div style={{ maxWidth: 760, marginBottom: 56, textAlign: align, marginLeft: align === 'center' ? 'auto' : 0, marginRight: align === 'center' ? 'auto' : 0 }}>
-      <div style={{
-        fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5,
-        textTransform: 'uppercase', color: dark ? 'var(--fg-on-dark-2)' : 'var(--fg-3)',
-        marginBottom: 16,
-      }}>{overline}</div>
-      <h2 style={{
-        fontFamily: 'var(--font-serif)', fontWeight: 500,
-        fontSize: 52, lineHeight: 1.20, letterSpacing: '-0.005em',
-        color: dark ? 'var(--fg-on-dark)' : 'var(--fg-1)', margin: 0,
-      }}>{title}</h2>
-      {body && (
-        <p style={{
-          fontFamily: 'var(--font-sans)', fontSize: 18, lineHeight: 1.60,
-          color: dark ? 'var(--fg-on-dark-2)' : 'var(--fg-2)',
-          marginTop: 20, maxWidth: 620,
-          marginLeft: align === 'center' ? 'auto' : 0, marginRight: align === 'center' ? 'auto' : 0,
-        }}>{body}</p>
-      )}
+    <div style={{ maxWidth:760, marginBottom:clamp(40,56), textAlign:align, marginLeft:align==='center'?'auto':0, marginRight:align==='center'?'auto':0 }}>
+      <div className="rgc-overline" style={{ color: dark ? 'var(--fg-on-dark-2)' : undefined, marginBottom:16 }}>{overline}</div>
+      <h2 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(28px,4vw,52px)', lineHeight:1.20, letterSpacing:'-0.005em', color: dark ? 'var(--fg-on-dark)' : 'var(--fg-1)', margin:0 }}>{title}</h2>
+      {body && <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(15px,2vw,18px)', lineHeight:1.60, color: dark ? 'var(--fg-on-dark-2)' : 'var(--fg-2)', marginTop:20, maxWidth:620, marginLeft:align==='center'?'auto':0, marginRight:align==='center'?'auto':0 }}>{body}</p>}
     </div>
   );
 }
+function clamp(min, max) { return `clamp(${min}px,${(min+max)/2/10}vw,${max}px)`; }
 
-// --------------------------------------------------- Sub CTA strip ----
+// ========================================================= SUB CTA ===========
 function SubCTA({ overline, title, body, ctaLabel, onClick }) {
   return (
-    <section style={{ background: 'var(--bg-near-black)', color: 'var(--fg-on-dark)', padding: '96px 28px' }}>
+    <section style={{ background:'var(--bg-near-black)', color:'var(--fg-on-dark)', padding:'var(--sv) var(--ph)' }}>
       <Reveal>
-        <div style={{ maxWidth: 1080, margin: '0 auto', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+        <div className="rgc-wrap-md rgc-g-subcta">
           <div>
-            <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: 'var(--fg-on-dark-2)', marginBottom: 16 }}>{overline}</div>
-            <h3 style={{ fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 44, lineHeight: 1.20, color: 'var(--fg-on-dark)', margin: 0 }}>{title}</h3>
-            {body && (
-              <p style={{ fontFamily: 'var(--font-sans)', fontSize: 17, lineHeight: 1.60, color: 'var(--fg-on-dark-2)', marginTop: 16, maxWidth: 560 }}>{body}</p>
-            )}
+            <div className="rgc-overline" style={{ color:'var(--fg-on-dark-2)', marginBottom:16 }}>{overline}</div>
+            <h3 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(28px,4vw,44px)', lineHeight:1.20, color:'var(--fg-on-dark)', margin:0 }}>{title}</h3>
+            {body && <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(15px,2vw,17px)', lineHeight:1.60, color:'var(--fg-on-dark-2)', marginTop:16, maxWidth:560 }}>{body}</p>}
           </div>
-          <button
-            className="rgc-cta-pill"
-            onClick={onClick}
-            style={{
-              fontFamily: 'var(--font-sans)', fontWeight: 500, fontSize: 16,
-              background: 'var(--brand)', color: 'var(--fg-on-dark)',
-              border: 0, padding: '16px 26px', borderRadius: 999,
-              boxShadow: '0 0 0 1px var(--brand)', cursor: 'pointer',
-              display: 'inline-flex', alignItems: 'center', gap: 10, justifySelf: 'end',
-            }}>
+          <button className="rgc-cta-pill" onClick={onClick}
+            style={{ fontFamily:'var(--font-sans)', fontWeight:500, fontSize:16, background:'var(--brand)', color:'var(--fg-on-dark)', border:0, padding:'16px 26px', borderRadius:999, boxShadow:'0 0 0 1px var(--brand)', cursor:'pointer', display:'inline-flex', alignItems:'center', gap:10, minHeight:44, whiteSpace:'nowrap' }}>
             {ctaLabel}
-            <i data-lucide="arrow-right" style={{ width: 16, height: 16 }}></i>
+            <i data-lucide="arrow-right" style={{ width:16, height:16 }}></i>
           </button>
         </div>
       </Reveal>
@@ -461,466 +477,197 @@ function SubCTA({ overline, title, body, ctaLabel, onClick }) {
   );
 }
 
-window.Nav = Nav;
-window.Footer = Footer;
-window.Photo = Photo;
-window.Reveal = Reveal;
-window.SectionHeader = SectionHeader;
-window.SubCTA = SubCTA;
-
-// ============================================================================
-// Rob Gray Construction — pages
-// ============================================================================
-
-// ============================================================================
-// Global data
-// ============================================================================
+// ============================================================= DATA ===========
 const WP = 'https://www.robgrayconstruction.com/wp-content/uploads/';
 
 const TEAM = [
-  {
-    name: 'Rob Gray',
-    role: 'Owner & lead builder',
-    bio: 'Thirty-five years on the tools and counting. Rob walks every project personally — from the first site visit to the final walk-through.',
-    img: './rob-gray-HD.png',
-  },
-  {
-    name: 'Buck',
-    role: 'Journeyman carpenter',
-    bio: "Outstanding performance and dedication, every time. Buck's finish work is the standard the rest of the crew builds toward.",
-    img: WP + '2015/01/%C2%A9Stevenwaynephotography.com450Buckblue1.jpg',
-  },
+  { name:'Rob Gray', role:'Owner & lead builder', bio:'Thirty-five years on the tools and counting. Rob walks every project personally — from the first site visit to the final walk-through.', img:'./rob-gray-HD.png' },
+  { name:'Buck', role:'Journeyman carpenter', bio:"Outstanding performance and dedication, every time. Buck's finish work is the standard the rest of the crew builds toward.", img: WP+'2015/01/%C2%A9Stevenwaynephotography.com450Buckblue1.jpg' },
 ];
 
 const PROJECTS = [
-  // 1. Pine Cove Cabin
   {
-    id: 'pine-cove',
-    title: 'Pine Cove cabin',
-    cat: 'Custom homes',
-    year: 2024,
-    sf: '2,400 sf',
-    img: WP + '2015/01/MG_378872dpi68.jpg',
-    description: 'A custom cabin set in the pines of Pine Cove — LEED Homes Gold Award certified. Warm wood interiors, stone accents, and a wraparound deck built to take in the mountain view.',
-    gallery: [
-      WP + '2015/01/MG_378872dpi68.jpg',
-      WP + '2015/01/MG_376872dpi61.jpg',
-      WP + '2015/01/MG_376772dpi60.jpg',
-      WP + '2015/01/MG_377172dpi62.jpg',
-      WP + '2015/01/MG_363572dpi20.jpg',
-      WP + '2015/01/MG_377672dpi64.jpg',
-      WP + '2015/01/MG_377372dpi63.jpg',
-      WP + '2015/01/MG_363472dpi19.jpg',
-      WP + '2015/01/MG_361972dpi15.jpg',
-      WP + '2015/01/MG_359872dpi6.jpg',
-      WP + '2015/01/MG_359372dpi5.jpg',
-      WP + '2015/01/MG_362072dpi16.jpg',
-    ],
+    id:'pine-cove', title:'Pine Cove cabin', cat:'Custom homes', year:2024, sf:'2,400 sf',
+    img: WP+'2015/01/MG_378872dpi68.jpg',
+    description:'A custom cabin set in the pines of Pine Cove — LEED Homes Gold Award certified. Warm wood interiors, stone accents, and a wraparound deck built to take in the mountain view.',
+    gallery:[ WP+'2015/01/MG_378872dpi68.jpg', WP+'2015/01/MG_376872dpi61.jpg', WP+'2015/01/MG_376772dpi60.jpg', WP+'2015/01/MG_377172dpi62.jpg', WP+'2015/01/MG_363572dpi20.jpg', WP+'2015/01/MG_377672dpi64.jpg', WP+'2015/01/MG_377372dpi63.jpg', WP+'2015/01/MG_363472dpi19.jpg', WP+'2015/01/MG_361972dpi15.jpg', WP+'2015/01/MG_359872dpi6.jpg', WP+'2015/01/MG_359372dpi5.jpg', WP+'2015/01/MG_362072dpi16.jpg' ],
   },
-  // 2. Pinecrest new construction
   {
-    id: 'pinecrest',
-    title: 'Pinecrest new construction',
-    cat: 'Custom homes',
-    year: 2021,
-    sf: '1,900 sf',
-    img: WP + '2015/01/MG_380272dpi77.jpg',
-    description: 'A new construction home in Pinecrest — framed from the ground up. Open-plan living, exposed beams, and large glazing that brings the forest inside.',
-    gallery: [
-      WP + '2015/01/MG_380272dpi77.jpg',
-      WP + '2015/01/MG_375572dpi57.jpg',
-      WP + '2015/01/MG_380372dpi78.jpg',
-      WP + '2015/01/MG_3747exterior5255.jpg',
-      WP + '2015/01/MG_366372dpi28.jpg',
-      WP + '2015/01/MG_366572dpi29.jpg',
-      WP + '2015/01/MG_365372dpi26.jpg',
-      WP + '2015/01/MG_364472dpi23.jpg',
-      WP + '2015/01/MG_367072dpi31.jpg',
-      WP + '2015/01/MG_366672dpi30.jpg',
-    ],
+    id:'pinecrest', title:'Pinecrest new construction', cat:'Custom homes', year:2021, sf:'1,900 sf',
+    img: WP+'2015/01/MG_380272dpi77.jpg',
+    description:'A new construction home in Pinecrest — framed from the ground up. Open-plan living, exposed beams, and large glazing that brings the forest inside.',
+    gallery:[ WP+'2015/01/MG_380272dpi77.jpg', WP+'2015/01/MG_375572dpi57.jpg', WP+'2015/01/MG_380372dpi78.jpg', WP+'2015/01/MG_3747exterior5255.jpg', WP+'2015/01/MG_366372dpi28.jpg', WP+'2015/01/MG_366572dpi29.jpg', WP+'2015/01/MG_365372dpi26.jpg', WP+'2015/01/MG_364472dpi23.jpg', WP+'2015/01/MG_367072dpi31.jpg', WP+'2015/01/MG_366672dpi30.jpg' ],
   },
-  // 3. Featured home
   {
-    id: 'featured-homes',
-    title: 'Featured home',
-    cat: 'Custom homes',
-    year: 2023,
-    sf: '2,800 sf',
-    img: WP + '2015/01/MG_379572dpi71.jpg',
-    description: 'A custom Idyllwild build showcasing quality craftsmanship at every scale — from structural framing to finish carpentry, stonework, and outdoor living.',
-    gallery: [
-      WP + '2015/01/MG_379572dpi71.jpg',
-      WP + '2015/01/MG_376172dpi59.jpg',
-      WP + '2015/01/MG_368172dpi34.jpg',
-      WP + '2015/01/MG_369272dpi37.jpg',
-      WP + '2015/01/MG_369372dpi38.jpg',
-      WP + '2015/01/MG_372572dpi48.jpg',
-      WP + '2015/01/MG_371372dpi43.jpg',
-      WP + '2015/01/MG_370872dpi42.jpg',
-      WP + '2015/01/MG_370772dpi41.jpg',
-    ],
+    id:'featured-homes', title:'Featured home', cat:'Custom homes', year:2023, sf:'2,800 sf',
+    img: WP+'2015/01/MG_379572dpi71.jpg',
+    description:'A custom Idyllwild build showcasing quality craftsmanship at every scale — from structural framing to finish carpentry, stonework, and outdoor living.',
+    gallery:[ WP+'2015/01/MG_379572dpi71.jpg', WP+'2015/01/MG_376172dpi59.jpg', WP+'2015/01/MG_368172dpi34.jpg', WP+'2015/01/MG_369272dpi37.jpg', WP+'2015/01/MG_369372dpi38.jpg', WP+'2015/01/MG_372572dpi48.jpg', WP+'2015/01/MG_371372dpi43.jpg', WP+'2015/01/MG_370872dpi42.jpg', WP+'2015/01/MG_370772dpi41.jpg' ],
   },
-  // 4. Tahquitz residence
   {
-    id: 'tahquitz',
-    title: 'Tahquitz residence',
-    cat: 'Custom homes',
-    year: 2022,
-    sf: '3,200 sf',
-    img: './tahquitz-cover.png',
-    description: 'A custom home in Idyllwild featured in Luxe Interiors & Design. Built carefully in the pines — from foundation to the finish work you notice every time you walk in.',
-    gallery: [
-      './tahquitz-cover.png',
-      WP + '2021/11/MG_2410.jpg',
-      WP + '2021/11/MG_2428.jpg',
-      WP + '2021/11/MG_2397.jpg',
-      WP + '2021/11/MG_2386.jpg',
-      WP + '2021/11/MG_2421.jpg',
-      WP + '2021/11/MG_2399.jpg',
-      WP + '2021/11/MG_2412.jpg',
-      WP + '2021/11/MG_2311.jpg',
-      WP + '2021/11/MG_2302.jpg',
-      WP + '2021/11/MG_2304.jpg',
-      WP + '2021/11/MG_2289.jpg',
-      WP + '2021/11/MG_2324.jpg',
-      WP + '2021/11/MG_2300.jpg',
-      WP + '2021/11/MG_2294.jpg',
-      WP + '2021/11/MG_2363.jpg',
-      WP + '2021/11/MG_2325.jpg',
-      WP + '2021/11/MG_2329.jpg',
-      WP + '2021/11/MG_2341.jpg',
-      WP + '2021/11/MG_2343.jpg',
-      WP + '2021/11/MG_2369.jpg',
-      WP + '2021/11/MG_2372.jpg',
-      WP + '2021/11/MG_2376.jpg',
-      WP + '2021/11/MG_2368.jpg',
-      WP + '2021/11/MG_2296.jpg',
-      WP + '2021/11/MG_2292.jpg',
-    ],
+    id:'tahquitz', title:'Tahquitz residence', cat:'Custom homes', year:2022, sf:'3,200 sf',
+    img:'./tahquitz-cover.png',
+    description:'A custom home in Idyllwild featured in Luxe Interiors & Design. Built carefully in the pines — from foundation to the finish work you notice every time you walk in.',
+    gallery:[ './tahquitz-cover.png', WP+'2021/11/MG_2410.jpg', WP+'2021/11/MG_2428.jpg', WP+'2021/11/MG_2397.jpg', WP+'2021/11/MG_2386.jpg', WP+'2021/11/MG_2421.jpg', WP+'2021/11/MG_2399.jpg', WP+'2021/11/MG_2412.jpg', WP+'2021/11/MG_2311.jpg', WP+'2021/11/MG_2302.jpg', WP+'2021/11/MG_2304.jpg', WP+'2021/11/MG_2289.jpg', WP+'2021/11/MG_2324.jpg', WP+'2021/11/MG_2300.jpg', WP+'2021/11/MG_2294.jpg', WP+'2021/11/MG_2363.jpg', WP+'2021/11/MG_2325.jpg', WP+'2021/11/MG_2329.jpg', WP+'2021/11/MG_2341.jpg', WP+'2021/11/MG_2343.jpg', WP+'2021/11/MG_2369.jpg', WP+'2021/11/MG_2372.jpg', WP+'2021/11/MG_2376.jpg', WP+'2021/11/MG_2368.jpg', WP+'2021/11/MG_2296.jpg', WP+'2021/11/MG_2292.jpg' ],
   },
-  // 5. Village restaurant
   {
-    id: 'village',
-    title: 'Village restaurant',
-    cat: 'Commercial',
-    year: 2023,
-    sf: '1,800 sf',
-    img: WP + '2015/02/MG_4126.jpg',
-    description: 'A commercial building renovation in downtown Idyllwild. Structural repairs, new finishes, and a complete interior buildout for a local restaurant.',
-    gallery: [
-      WP + '2015/02/MG_4126.jpg',
-      WP + '2015/01/MG_9576.jpg', WP + '2015/01/MG_9579.jpg',
-      WP + '2015/01/MG_9582.jpg', WP + '2015/01/MG_9583.jpg',
-      WP + '2015/01/MG_9588.jpg', WP + '2015/01/MG_9591.jpg',
-      WP + '2015/01/MG_9592.jpg', WP + '2015/01/MG_9593.jpg',
-      WP + '2015/01/MG_9594.jpg', WP + '2015/01/MG_9597.jpg',
-      WP + '2015/01/MG_9600.jpg', WP + '2015/01/MG_9602.jpg',
-      WP + '2015/01/MG_9604.jpg', WP + '2015/01/MG_9608.jpg',
-      WP + '2015/01/MG_9609.jpg', WP + '2015/01/MG_9611.jpg',
-      WP + '2015/01/MG_9614.jpg', WP + '2015/01/MG_9619.jpg',
-      WP + '2015/01/MG_9620.jpg', WP + '2015/01/MG_9621.jpg',
-      WP + '2015/01/MG_9626.jpg',
-      WP + '2015/02/MG_4127.jpg', WP + '2015/02/MG_4130.jpg',
-      WP + '2015/02/MG_4131.jpg', WP + '2015/02/MG_4134.jpg',
-      WP + '2015/02/MG_4136.jpg', WP + '2015/02/MG_4137.jpg',
-      WP + '2015/02/MG_4138.jpg', WP + '2015/02/MG_4139.jpg',
-      WP + '2015/02/MG_4140.jpg', WP + '2015/02/MG_4141.jpg',
-      WP + '2015/02/MG_4142.jpg',
-    ],
+    id:'village', title:'Village restaurant', cat:'Commercial', year:2023, sf:'1,800 sf',
+    img: WP+'2015/02/MG_4126.jpg',
+    description:'A commercial building renovation in downtown Idyllwild. Structural repairs, new finishes, and a complete interior buildout for a local restaurant.',
+    gallery:[ WP+'2015/02/MG_4126.jpg', WP+'2015/01/MG_9576.jpg', WP+'2015/01/MG_9579.jpg', WP+'2015/01/MG_9582.jpg', WP+'2015/01/MG_9583.jpg', WP+'2015/01/MG_9588.jpg', WP+'2015/01/MG_9591.jpg', WP+'2015/01/MG_9592.jpg', WP+'2015/01/MG_9593.jpg', WP+'2015/01/MG_9594.jpg', WP+'2015/01/MG_9597.jpg', WP+'2015/01/MG_9600.jpg', WP+'2015/01/MG_9602.jpg', WP+'2015/01/MG_9604.jpg', WP+'2015/01/MG_9608.jpg', WP+'2015/01/MG_9609.jpg', WP+'2015/01/MG_9611.jpg', WP+'2015/01/MG_9614.jpg', WP+'2015/01/MG_9619.jpg', WP+'2015/01/MG_9620.jpg', WP+'2015/01/MG_9621.jpg', WP+'2015/01/MG_9626.jpg', WP+'2015/02/MG_4127.jpg', WP+'2015/02/MG_4130.jpg', WP+'2015/02/MG_4131.jpg', WP+'2015/02/MG_4134.jpg', WP+'2015/02/MG_4136.jpg', WP+'2015/02/MG_4137.jpg', WP+'2015/02/MG_4138.jpg', WP+'2015/02/MG_4139.jpg', WP+'2015/02/MG_4140.jpg', WP+'2015/02/MG_4141.jpg', WP+'2015/02/MG_4142.jpg' ],
   },
-  // 6. Studio bath
   {
-    id: 'studio-bath',
-    title: 'Studio bath',
-    cat: 'Bathrooms',
-    year: 2022,
-    sf: '90 sf',
-    img: WP + '2015/01/MG_367072dpi31.jpg',
-    description: 'A compact studio bathroom remodel. Every inch carefully planned — heated floor, custom tile work, and a walk-in shower in 90 square feet.',
-    gallery: [
-      WP + '2015/01/MG_367072dpi31.jpg',
-      WP + '2015/01/MG_366672dpi30.jpg',
-      WP + '2015/01/MG_370872dpi42.jpg',
-      WP + '2015/01/MG_360872dpi9.jpg',
-      WP + '2015/01/MG_370772dpi41.jpg',
-      WP + '2015/01/MG_360972dpi10.jpg',
-    ],
+    id:'studio-bath', title:'Studio bath', cat:'Bathrooms', year:2022, sf:'90 sf',
+    img: WP+'2015/01/MG_367072dpi31.jpg',
+    description:'A compact studio bathroom remodel. Every inch carefully planned — heated floor, custom tile work, and a walk-in shower in 90 square feet.',
+    gallery:[ WP+'2015/01/MG_367072dpi31.jpg', WP+'2015/01/MG_366672dpi30.jpg', WP+'2015/01/MG_370872dpi42.jpg', WP+'2015/01/MG_360872dpi9.jpg', WP+'2015/01/MG_370772dpi41.jpg', WP+'2015/01/MG_360972dpi10.jpg' ],
   },
-  // 9. Fern Valley kitchen
   {
-    id: 'fern-valley',
-    title: 'Fern Valley kitchen',
-    cat: 'Kitchens',
-    year: 2024,
-    sf: '320 sf',
-    img: WP + '2015/01/MG_363572dpi20.jpg',
-    description: 'Custom kitchens — right down to custom cabinetry and hand-crafted wood countertops. A full remodel in Fern Valley, redesigned from the studs up.',
-    gallery: [
-      WP + '2015/01/MG_363572dpi20.jpg',
-      WP + '2015/01/MG_366072dpi27.jpg',
-      WP + '2015/01/MG_366372dpi28.jpg',
-    ],
+    id:'fern-valley', title:'Fern Valley kitchen', cat:'Kitchens', year:2024, sf:'320 sf',
+    img: WP+'2015/01/MG_363572dpi20.jpg',
+    description:'Custom kitchens — right down to custom cabinetry and hand-crafted wood countertops. A full remodel in Fern Valley, redesigned from the studs up.',
+    gallery:[ WP+'2015/01/MG_363572dpi20.jpg', WP+'2015/01/MG_366072dpi27.jpg', WP+'2015/01/MG_366372dpi28.jpg' ],
   },
 ];
 
-// =============================================================== HOME =====
+// ============================================================== HOME ==========
 function HomePage({ onNavigate }) {
   useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, []);
 
   const services = [
-    { icon: 'home',       title: 'Custom homes' },
-    { icon: 'hard-hat',   title: 'New construction' },
-    { icon: 'building-2', title: 'Commercial' },
-    { icon: 'chef-hat',   title: 'Kitchens' },
-    { icon: 'bath',       title: 'Bathrooms' },
-    { icon: 'trees',      title: 'Outdoor & decking' },
-    { icon: 'mountain',   title: 'Stonework' },
-    { icon: 'ruler',      title: 'Details' },
+    { icon:'home',       title:'Custom homes' },
+    { icon:'hard-hat',   title:'New construction' },
+    { icon:'building-2', title:'Commercial' },
+    { icon:'chef-hat',   title:'Kitchens' },
+    { icon:'bath',       title:'Bathrooms' },
+    { icon:'trees',      title:'Outdoor & decking' },
+    { icon:'mountain',   title:'Stonework' },
+    { icon:'ruler',      title:'Details' },
   ];
 
   return (
     <div className="rgc-page">
-      {/* ---------- HERO (full-bleed, dark scrim, "Let us help") ---------- */}
-      <section style={{
-        position: 'relative', minHeight: '100vh',
-        display: 'flex', alignItems: 'center',
-        overflow: 'hidden',
-      }}>
-        {/* hero photo */}
-        <div className="rgc-hero-img" style={{ position: 'absolute', inset: 0, overflow: 'hidden' }}>
-          <img src="./rob-gray-hero.png" alt="Rob Gray Construction — mountain home exterior" style={{
-            width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center',
-          }}/>
+
+      {/* HERO */}
+      <section style={{ position:'relative', minHeight:'100vh', display:'flex', alignItems:'center', overflow:'hidden' }}>
+        <div className="rgc-hero-img" style={{ position:'absolute', inset:0, overflow:'hidden' }}>
+          <img src="./rob-gray-hero.png" alt="Rob Gray Construction — mountain home exterior" style={{ width:'100%', height:'100%', objectFit:'cover', objectPosition:'center' }}/>
         </div>
-
-        {/* dark scrim for legibility */}
-        <div style={{
-          position: 'absolute', inset: 0,
-          background: 'linear-gradient(180deg, rgba(20,20,19,0.55) 0%, rgba(20,20,19,0.35) 35%, rgba(20,20,19,0.6) 100%)',
-        }}></div>
-
-        {/* content */}
-        <div style={{
-          position: 'relative', zIndex: 2,
-          maxWidth: 1280, margin: '0 auto', padding: '120px 28px 80px',
-          width: '100%', textAlign: 'center', color: 'var(--fg-on-dark)',
-        }}>
-          <div className="rgc-fade-up" style={{
-            fontFamily: 'var(--font-sans)', fontSize: 11, letterSpacing: 0.6,
-            textTransform: 'uppercase', color: 'rgba(245,244,237,0.78)',
-            marginBottom: 32, animationDelay: '120ms',
-          }}>Idyllwild, California · Lic. B586585</div>
-
-          <h1 className="rgc-fade-up" style={{
-            fontFamily: 'var(--font-serif)', fontWeight: 500,
-            fontSize: 'clamp(56px, 8vw, 120px)', lineHeight: 1.02,
-            letterSpacing: '-0.01em', color: 'var(--fg-on-dark)',
-            margin: 0, animationDelay: '240ms',
-          }}>
-            Let us help.
-          </h1>
-
-          <p className="rgc-fade-up" style={{
-            fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontWeight: 400,
-            fontSize: 'clamp(18px, 1.6vw, 22px)', lineHeight: 1.50,
-            color: 'rgba(245,244,237,0.86)',
-            margin: '28px auto 0', maxWidth: 620, animationDelay: '360ms',
-          }}>
+        <div style={{ position:'absolute', inset:0, background:'linear-gradient(180deg,rgba(20,20,19,0.55) 0%,rgba(20,20,19,0.35) 35%,rgba(20,20,19,0.6) 100%)' }}></div>
+        <div style={{ position:'relative', zIndex:2, maxWidth:1280, margin:'0 auto', padding:'clamp(100px,15vw,140px) var(--ph) clamp(60px,8vw,80px)', width:'100%', textAlign:'center', color:'var(--fg-on-dark)' }}>
+          <div className="rgc-fade-up" style={{ fontFamily:'var(--font-sans)', fontSize:11, letterSpacing:0.6, textTransform:'uppercase', color:'rgba(245,244,237,0.78)', marginBottom:32, animationDelay:'120ms' }}>Idyllwild, California · Lic. B586585</div>
+          <h1 className="rgc-fade-up" style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(48px,10vw,120px)', lineHeight:1.02, letterSpacing:'-0.01em', color:'var(--fg-on-dark)', margin:0, animationDelay:'240ms' }}>Let us help.</h1>
+          <p className="rgc-fade-up" style={{ fontFamily:'var(--font-serif)', fontStyle:'italic', fontWeight:400, fontSize:'clamp(16px,2.5vw,22px)', lineHeight:1.50, color:'rgba(245,244,237,0.86)', margin:'28px auto 0', maxWidth:620, animationDelay:'360ms' }}>
             Honesty and integrity. Award-winning homes, built carefully in Idyllwild — twenty-five years and counting.
           </p>
-
-          <div className="rgc-fade-up" style={{
-            display: 'flex', justifyContent: 'center', gap: 14, marginTop: 44,
-            animationDelay: '480ms', flexWrap: 'wrap',
-          }}>
-            <button
-              className="rgc-cta-pill rgc-pulse"
-              onClick={() => onNavigate('team')}
-              style={{
-                fontFamily: 'var(--font-sans)', fontWeight: 500, fontSize: 16,
-                background: 'var(--brand)', color: 'var(--fg-on-dark)',
-                border: 0, padding: '16px 28px', borderRadius: 999,
-                boxShadow: '0 0 0 1px var(--brand)', cursor: 'pointer',
-                display: 'inline-flex', alignItems: 'center', gap: 10,
-              }}>
+          <div className="rgc-fade-up" style={{ display:'flex', justifyContent:'center', gap:14, marginTop:44, animationDelay:'480ms', flexWrap:'wrap' }}>
+            <button className="rgc-cta-pill rgc-pulse" onClick={() => onNavigate('team')}
+              style={{ fontFamily:'var(--font-sans)', fontWeight:500, fontSize:'clamp(14px,2vw,16px)', background:'var(--brand)', color:'var(--fg-on-dark)', border:0, padding:'16px 28px', borderRadius:999, boxShadow:'0 0 0 1px var(--brand)', cursor:'pointer', display:'inline-flex', alignItems:'center', gap:10, minHeight:44 }}>
               Meet the team
-              <i data-lucide="arrow-right" style={{ width: 16, height: 16 }}></i>
+              <i data-lucide="arrow-right" style={{ width:16, height:16 }}></i>
             </button>
-            <button
-              onClick={() => onNavigate('portfolio')}
-              style={{
-                fontFamily: 'var(--font-sans)', fontWeight: 500, fontSize: 16,
-                background: 'rgba(245,244,237,0.10)',
-                color: 'var(--fg-on-dark)',
-                border: '1px solid rgba(245,244,237,0.32)',
-                padding: '16px 22px', borderRadius: 999, cursor: 'pointer',
-                backdropFilter: 'blur(4px)',
-                transition: 'background 200ms cubic-bezier(0.32,0.72,0,1)',
-              }}
-              onMouseEnter={e => e.currentTarget.style.background = 'rgba(245,244,237,0.18)'}
-              onMouseLeave={e => e.currentTarget.style.background = 'rgba(245,244,237,0.10)'}>
+            <button onClick={() => onNavigate('portfolio')}
+              style={{ fontFamily:'var(--font-sans)', fontWeight:500, fontSize:'clamp(14px,2vw,16px)', background:'rgba(245,244,237,0.10)', color:'var(--fg-on-dark)', border:'1px solid rgba(245,244,237,0.32)', padding:'16px 22px', borderRadius:999, cursor:'pointer', backdropFilter:'blur(4px)', transition:'background 200ms', minHeight:44 }}
+              onMouseEnter={e => e.currentTarget.style.background='rgba(245,244,237,0.18)'}
+              onMouseLeave={e => e.currentTarget.style.background='rgba(245,244,237,0.10)'}>
               See the portfolio
             </button>
           </div>
-
-          {/* scroll cue */}
-          <div className="rgc-scroll-cue rgc-fade-in" style={{
-            marginTop: 96, display: 'inline-flex', flexDirection: 'column',
-            alignItems: 'center', gap: 8, animationDelay: '900ms',
-          }}>
-            <div style={{
-              fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.6,
-              textTransform: 'uppercase', color: 'rgba(245,244,237,0.6)',
-            }}>Scroll</div>
-            <i data-lucide="chevron-down" style={{ width: 18, height: 18, color: 'rgba(245,244,237,0.6)' }}></i>
+          <div className="rgc-scroll-cue rgc-fade-in" style={{ marginTop:96, display:'inline-flex', flexDirection:'column', alignItems:'center', gap:8, animationDelay:'900ms' }}>
+            <div style={{ fontFamily:'var(--font-sans)', fontSize:10, letterSpacing:0.6, textTransform:'uppercase', color:'rgba(245,244,237,0.6)' }}>Scroll</div>
+            <i data-lucide="chevron-down" style={{ width:18, height:18, color:'rgba(245,244,237,0.6)' }}></i>
           </div>
         </div>
       </section>
 
-      {/* ---------- INTRO STATEMENT ---------- */}
-      <section style={{ background: 'var(--bg-parchment)', padding: '120px 28px' }}>
-        <div style={{ maxWidth: 880, margin: '0 auto', textAlign: 'center' }}>
+      {/* INTRO */}
+      <section className="rgc-sec" style={{ background:'var(--bg-parchment)' }}>
+        <div className="rgc-wrap-sm" style={{ textAlign:'center' }}>
           <Reveal>
-            <div style={{
-              fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5,
-              textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 20,
-            }}>Honesty and integrity</div>
-            <h2 style={{
-              fontFamily: 'var(--font-serif)', fontWeight: 500,
-              fontSize: 'clamp(36px, 4.4vw, 56px)', lineHeight: 1.20,
-              letterSpacing: '-0.005em', color: 'var(--fg-1)', margin: 0,
-            }}>From concept to completion, we take the time to make sure each milestone is met with the highest level of craftsmanship and professionalism.</h2>
-            <div style={{ height: 1, width: 60, background: 'var(--brand)', margin: '40px auto 0' }}></div>
+            <div className="rgc-overline" style={{ marginBottom:20 }}>Honesty and integrity</div>
+            <h2 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(28px,4.4vw,56px)', lineHeight:1.20, letterSpacing:'-0.005em', color:'var(--fg-1)', margin:0 }}>From concept to completion, we take the time to make sure each milestone is met with the highest level of craftsmanship and professionalism.</h2>
+            <div style={{ height:1, width:60, background:'var(--brand)', margin:'40px auto 0' }}></div>
           </Reveal>
         </div>
       </section>
 
-      {/* ---------- STATS ---------- */}
-      <section style={{
-        borderTop: '1px solid var(--border-cream)',
-        borderBottom: '1px solid var(--border-cream)',
-        background: 'var(--bg-parchment)',
-      }}>
-        <div style={{
-          maxWidth: 1280, margin: '0 auto', padding: '64px 28px',
-          display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 32,
-        }}>
+      {/* STATS */}
+      <section className="rgc-sec-stats">
+        <div className="rgc-wrap rgc-g-stats">
           {[
-            { n: '25', label: 'Years building in Idyllwild' },
-            { n: '7',  label: 'Industry awards' },
-            { n: '100+', label: 'Homes & projects' },
-            { n: 'B586585', label: 'California license', mono: true },
-          ].map((s, i) => (
-            <Reveal key={s.label} delay={i * 100}>
+            { n:'25',      label:'Years building in Idyllwild' },
+            { n:'7',       label:'Industry awards' },
+            { n:'100+',    label:'Homes & projects' },
+            { n:'B586585', label:'California license', mono:true },
+          ].map((s,i) => (
+            <Reveal key={s.label} delay={i*100}>
               <div>
-                <div style={{
-                  fontFamily: s.mono ? 'var(--font-mono)' : 'var(--font-serif)',
-                  fontWeight: 500,
-                  fontSize: s.mono ? 24 : 64, lineHeight: 1.10,
-                  color: 'var(--brand)',
-                  letterSpacing: s.mono ? -0.32 : 'normal',
-                }}>{s.n}</div>
-                <div style={{
-                  fontFamily: 'var(--font-sans)', fontSize: 14,
-                  color: 'var(--fg-2)', marginTop: 8,
-                }}>{s.label}</div>
+                <div style={{ fontFamily: s.mono ? 'var(--font-mono)' : 'var(--font-serif)', fontWeight:500, fontSize: s.mono ? 'clamp(18px,2.5vw,24px)' : 'clamp(40px,6vw,64px)', lineHeight:1.10, color:'var(--brand)', letterSpacing: s.mono ? -0.32 : 'normal' }}>{s.n}</div>
+                <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--fg-2)', marginTop:8 }}>{s.label}</div>
               </div>
             </Reveal>
           ))}
         </div>
       </section>
 
-      {/* ---------- WHAT WE BUILD ---------- */}
-      <section style={{ background: 'var(--bg-parchment)', padding: '120px 28px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-          <Reveal>
-            <SectionHeader
-              overline="What we build"
-              title="Eight things, done one at a time."
-              body="Custom homes, kitchens, baths, stonework, and the small commercial jobs that make a village. We pick up each piece carefully and we put it down once."
-            />
-          </Reveal>
-          <div className="rgc-stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16 }}>
+      {/* SERVICES */}
+      <section className="rgc-sec" style={{ background:'var(--bg-parchment)' }}>
+        <div className="rgc-wrap">
+          <Reveal><SectionHeader overline="What we build" title="Eight things, done one at a time." body="Custom homes, kitchens, baths, stonework, and the small commercial jobs that make a village. We pick up each piece carefully and we put it down once."/></Reveal>
+          <div className="rgc-stagger rgc-g4">
             {services.map(s => (
-              <div key={s.title}
-                   className="rgc-service-card"
-                   onClick={() => onNavigate('portfolio')}
-                   style={{
-                     background: 'var(--bg-ivory)',
-                     border: '1px solid var(--border-cream)',
-                     borderRadius: 16, padding: 28, cursor: 'pointer',
-                   }}>
-                <i data-lucide={s.icon} style={{ width: 28, height: 28, color: 'var(--brand)' }}></i>
-                <div style={{
-                  fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 22,
-                  color: 'var(--fg-1)', marginTop: 24, lineHeight: 1.20,
-                }}>{s.title}</div>
+              <div key={s.title} className="rgc-service-card" onClick={() => onNavigate('portfolio')}
+                style={{ background:'var(--bg-ivory)', border:'1px solid var(--border-cream)', borderRadius:16, padding:'clamp(18px,3vw,28px)', cursor:'pointer', minHeight:44 }}>
+                <i data-lucide={s.icon} style={{ width:28, height:28, color:'var(--brand)' }}></i>
+                <div style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(17px,2vw,22px)', color:'var(--fg-1)', marginTop:24, lineHeight:1.20 }}>{s.title}</div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ---------- FEATURED WORK SLOT ---------- */}
-      <section style={{ background: 'var(--bg-parchment)', padding: '40px 28px 120px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 24 }}>
+      {/* FEATURED WORK */}
+      <section style={{ background:'var(--bg-parchment)', padding:'0 var(--ph) var(--sv)' }}>
+        <div className="rgc-wrap rgc-g-feat">
           <Reveal>
-            <div onClick={() => onNavigate('project', PROJECTS.find(p => p.id === 'pinecrest'))} style={{ cursor: 'pointer' }}>
-              <Photo src={WP + '2015/01/MG_380272dpi77.jpg'} aspect="4/3" caption="Pinecrest new construction" />
-              <div style={{ marginTop: 14, display: 'flex', justifyContent: 'space-between' }}>
-                <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--fg-2)' }}>Custom home · 2021</div>
-                <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--brand)' }}>View →</div>
+            <div onClick={() => onNavigate('project', PROJECTS.find(p => p.id==='pinecrest'))} style={{ cursor:'pointer' }}>
+              <Photo src={WP+'2015/01/MG_380272dpi77.jpg'} aspect="4/3" caption="Pinecrest new construction"/>
+              <div style={{ marginTop:14, display:'flex', justifyContent:'space-between' }}>
+                <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--fg-2)' }}>Custom home · 2021</div>
+                <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--brand)' }}>View →</div>
               </div>
             </div>
           </Reveal>
           <Reveal delay={120}>
-            <div onClick={() => onNavigate('project', PROJECTS.find(p => p.id === 'featured-homes'))} style={{ cursor: 'pointer' }}>
-              <Photo src={WP + '2015/01/MG_379572dpi71.jpg'} aspect="4/3" caption="Featured home" />
-              <div style={{ marginTop: 14, display: 'flex', justifyContent: 'space-between' }}>
-                <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--fg-2)' }}>Custom home · 2023</div>
-                <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--brand)' }}>View →</div>
+            <div onClick={() => onNavigate('project', PROJECTS.find(p => p.id==='featured-homes'))} style={{ cursor:'pointer' }}>
+              <Photo src={WP+'2015/01/MG_379572dpi71.jpg'} aspect="4/3" caption="Featured home"/>
+              <div style={{ marginTop:14, display:'flex', justifyContent:'space-between' }}>
+                <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--fg-2)' }}>Custom home · 2023</div>
+                <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--brand)' }}>View →</div>
               </div>
             </div>
           </Reveal>
         </div>
       </section>
 
-      <SubCTA
-        overline="Ready to start?"
-        title="Tell us what you're thinking."
-        body="A few sentences are enough. We read everything that comes in and reply within two business days."
-        ctaLabel="Contact Rob"
-        onClick={() => onNavigate('contact')}
-      />
+      <SubCTA overline="Ready to start?" title="Tell us what you're thinking." body="A few sentences are enough. We read everything that comes in and reply within two business days." ctaLabel="Contact Rob" onClick={() => onNavigate('contact')}/>
     </div>
   );
 }
 
-// =============================================================== TEAM =====
+// ============================================================== TEAM ==========
 function TeamPage({ onNavigate }) {
   useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, []);
-
-  const team = TEAM;
-
   return (
-    <div className="rgc-page" style={{ background: 'var(--bg-parchment)' }}>
-      {/* Page hero */}
-      <section style={{ padding: '160px 28px 80px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '1.1fr 0.9fr', gap: 64, alignItems: 'end' }}>
+    <div className="rgc-page" style={{ background:'var(--bg-parchment)' }}>
+
+      {/* HERO */}
+      <section className="rgc-sec-hero">
+        <div className="rgc-wrap rgc-g-hero">
           <Reveal>
-            <div style={{
-              fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5,
-              textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 24,
-            }}>Meet the team</div>
-            <h1 style={{
-              fontFamily: 'var(--font-serif)', fontWeight: 500,
-              fontSize: 'clamp(48px, 6.4vw, 88px)', lineHeight: 1.05,
-              letterSpacing: '-0.01em', color: 'var(--fg-1)', margin: 0,
-            }}>One crew, on every job.</h1>
-            <p style={{
-              fontFamily: 'var(--font-sans)', fontSize: 19, lineHeight: 1.60,
-              color: 'var(--fg-2)', marginTop: 28, maxWidth: 560,
-            }}>We are an Idyllwild-based general contractor. The same hands that bid your project are the hands on the saw, the trowel, and the final brush. That is the only way we know how to build.</p>
+            <div className="rgc-overline" style={{ marginBottom:24 }}>Meet the team</div>
+            <h1 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(40px,6.4vw,88px)', lineHeight:1.05, letterSpacing:'-0.01em', color:'var(--fg-1)', margin:0 }}>One crew, on every job.</h1>
+            <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(15px,2vw,19px)', lineHeight:1.60, color:'var(--fg-2)', marginTop:28, maxWidth:560 }}>We are an Idyllwild-based general contractor. The same hands that bid your project are the hands on the saw, the trowel, and the final brush. That is the only way we know how to build.</p>
           </Reveal>
           <Reveal delay={120}>
             <Photo src="./rob-gray-HD-2.png" aspect="4/5" caption="Rob Gray, owner"/>
@@ -928,82 +675,51 @@ function TeamPage({ onNavigate }) {
         </div>
       </section>
 
-      {/* Founder note */}
-      <section style={{ padding: '80px 28px' }}>
-        <div style={{ maxWidth: 880, margin: '0 auto' }}>
+      {/* FOUNDER NOTE */}
+      <section className="rgc-sec-sm" style={{ paddingTop:'var(--sv-sm)', paddingBottom:'var(--sv-sm)' }}>
+        <div className="rgc-wrap-sm">
           <Reveal>
-            <div style={{
-              fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5,
-              textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 16,
-            }}>A note from Rob</div>
-            <p style={{
-              fontFamily: 'var(--font-serif)', fontSize: 25, lineHeight: 1.40,
-              color: 'var(--fg-1)', margin: 0,
-            }}>When you are looking for a general contractor in Idyllwild — for a custom home, a kitchen, a stone hearth, or a small commercial build — you are looking for someone who will tell you the truth and do the work the right way. That is the whole job. We have been doing it for twenty-five years.</p>
-            <div style={{ marginTop: 32, display: 'flex', alignItems: 'center', gap: 12 }}>
-              <div style={{ width: 40, height: 1, background: 'var(--fg-3)' }}></div>
-              <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--fg-2)' }}>Rob Gray, founder · Lic. B586585</div>
+            <div className="rgc-overline" style={{ marginBottom:16 }}>A note from Rob</div>
+            <p style={{ fontFamily:'var(--font-serif)', fontSize:'clamp(18px,2.5vw,25px)', lineHeight:1.40, color:'var(--fg-1)', margin:0 }}>When you are looking for a general contractor in Idyllwild — for a custom home, a kitchen, a stone hearth, or a small commercial build — you are looking for someone who will tell you the truth and do the work the right way. That is the whole job. We have been doing it for twenty-five years.</p>
+            <div style={{ marginTop:32, display:'flex', alignItems:'center', gap:12 }}>
+              <div style={{ width:40, height:1, background:'var(--fg-3)' }}></div>
+              <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--fg-2)' }}>Rob Gray, founder · Lic. B586585</div>
             </div>
           </Reveal>
         </div>
       </section>
 
-      {/* ---- Meet Rob ---- */}
-      <section style={{ background: 'var(--bg-ivory)', padding: '96px 28px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 80, alignItems: 'start' }}>
+      {/* MEET ROB */}
+      <section className="rgc-sec" style={{ background:'var(--bg-ivory)' }}>
+        <div className="rgc-wrap rgc-g-meet">
           <Reveal>
-            <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 20 }}>Meet Rob</div>
-            <h2 style={{ fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 'clamp(32px, 3.5vw, 48px)', lineHeight: 1.18, letterSpacing: '-0.005em', color: 'var(--fg-1)', margin: '0 0 28px' }}>
-              Integrity is a must in our business.
-            </h2>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 16, lineHeight: 1.72, color: 'var(--fg-2)', margin: '0 0 18px' }}>
-              With thirty-five years in construction, Rob has built his company on meticulous attention to detail in fine home building. Every project is treated as a showcase — the kind of work that earns the next one.
-            </p>
-            <p style={{ fontFamily: 'var(--font-sans)', fontSize: 16, lineHeight: 1.72, color: 'var(--fg-2)', margin: '0 0 18px' }}>
-              He has assembled skilled tradespeople who share his standards for workmanship and ethics, serving the San Jacinto Mountain communities of Idyllwild, Pine Cove, Mountain Center, and Garner Valley.
-            </p>
-            <div style={{ marginTop: 36, paddingTop: 28, borderTop: '1px solid var(--border-cream)' }}>
-              <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 14 }}>Service areas</div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-                {['Idyllwild', 'Pine Cove', 'Mountain Center', 'Garner Valley'].map(area => (
-                  <span key={area} style={{
-                    fontFamily: 'var(--font-sans)', fontSize: 13, fontWeight: 500,
-                    background: 'var(--bg-parchment)', border: '1px solid var(--border-warm)',
-                    padding: '6px 14px', borderRadius: 999, color: 'var(--fg-2)',
-                  }}>{area}</span>
+            <div className="rgc-overline" style={{ marginBottom:20 }}>Meet Rob</div>
+            <h2 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(26px,3.5vw,48px)', lineHeight:1.18, letterSpacing:'-0.005em', color:'var(--fg-1)', margin:'0 0 28px' }}>Integrity is a must in our business.</h2>
+            <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(14px,1.8vw,16px)', lineHeight:1.72, color:'var(--fg-2)', margin:'0 0 18px' }}>With thirty-five years in construction, Rob has built his company on meticulous attention to detail in fine home building. Every project is treated as a showcase — the kind of work that earns the next one.</p>
+            <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(14px,1.8vw,16px)', lineHeight:1.72, color:'var(--fg-2)', margin:'0 0 18px' }}>He has assembled skilled tradespeople who share his standards for workmanship and ethics, serving the San Jacinto Mountain communities of Idyllwild, Pine Cove, Mountain Center, and Garner Valley.</p>
+            <div style={{ marginTop:36, paddingTop:28, borderTop:'1px solid var(--border-cream)' }}>
+              <div className="rgc-overline" style={{ marginBottom:14 }}>Service areas</div>
+              <div style={{ display:'flex', flexWrap:'wrap', gap:8 }}>
+                {['Idyllwild','Pine Cove','Mountain Center','Garner Valley'].map(area => (
+                  <span key={area} style={{ fontFamily:'var(--font-sans)', fontSize:13, fontWeight:500, background:'var(--bg-parchment)', border:'1px solid var(--border-warm)', padding:'8px 14px', borderRadius:999, color:'var(--fg-2)', minHeight:44, display:'inline-flex', alignItems:'center' }}>{area}</span>
                 ))}
               </div>
             </div>
           </Reveal>
-
           <Reveal delay={120}>
-            <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 20 }}>What clients say</div>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+            <div className="rgc-overline" style={{ marginBottom:20 }}>What clients say</div>
+            <div style={{ display:'flex', flexDirection:'column', gap:20 }}>
               {[
-                {
-                  quote: 'Rob has tremendous integrity and craftmanship. We could not have been more pleased with the quality of work on our multi-home family project.',
-                  attr: 'Pam & Andy Horowitz',
-                  detail: 'LEED-certified compound, Idyllwild',
-                },
-                {
-                  quote: "Rob has always been there for us — for more than twenty years of ongoing work and maintenance, he's never let us down.",
-                  attr: 'Walter Parks',
-                  detail: 'Repeat client, 20+ years',
-                },
+                { quote:'Rob has tremendous integrity and craftmanship. We could not have been more pleased with the quality of work on our multi-home family project.', attr:'Pam & Andy Horowitz', detail:'LEED-certified compound, Idyllwild' },
+                { quote:"Rob has always been there for us — for more than twenty years of ongoing work and maintenance, he's never let us down.", attr:'Walter Parks', detail:'Repeat client, 20+ years' },
               ].map(t => (
-                <div key={t.attr} style={{
-                  background: 'var(--bg-parchment)', borderRadius: 16,
-                  padding: '28px 32px', border: '1px solid var(--border-cream)',
-                }}>
-                  <p style={{
-                    fontFamily: 'var(--font-serif)', fontStyle: 'italic', fontSize: 19,
-                    lineHeight: 1.55, color: 'var(--fg-1)', margin: 0,
-                  }}>&ldquo;{t.quote}&rdquo;</p>
-                  <div style={{ marginTop: 20, display: 'flex', alignItems: 'center', gap: 12 }}>
-                    <div style={{ width: 32, height: 1, background: 'var(--brand)', flexShrink: 0 }}></div>
+                <div key={t.attr} style={{ background:'var(--bg-parchment)', borderRadius:16, padding:'clamp(20px,3vw,28px) clamp(20px,3vw,32px)', border:'1px solid var(--border-cream)' }}>
+                  <p style={{ fontFamily:'var(--font-serif)', fontStyle:'italic', fontSize:'clamp(16px,2vw,19px)', lineHeight:1.55, color:'var(--fg-1)', margin:0 }}>&ldquo;{t.quote}&rdquo;</p>
+                  <div style={{ marginTop:20, display:'flex', alignItems:'center', gap:12 }}>
+                    <div style={{ width:32, height:1, background:'var(--brand)', flexShrink:0 }}></div>
                     <div>
-                      <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, fontWeight: 500, color: 'var(--fg-1)' }}>{t.attr}</div>
-                      <div style={{ fontFamily: 'var(--font-sans)', fontSize: 12, color: 'var(--fg-3)', marginTop: 2 }}>{t.detail}</div>
+                      <div style={{ fontFamily:'var(--font-sans)', fontSize:14, fontWeight:500, color:'var(--fg-1)' }}>{t.attr}</div>
+                      <div style={{ fontFamily:'var(--font-sans)', fontSize:12, color:'var(--fg-3)', marginTop:2 }}>{t.detail}</div>
                     </div>
                   </div>
                 </div>
@@ -1013,34 +729,18 @@ function TeamPage({ onNavigate }) {
         </div>
       </section>
 
-      {/* Team grid */}
-      <section style={{ padding: '80px 28px 120px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-          <Reveal>
-            <SectionHeader
-              overline="The crew"
-              title="One team."
-              body="The same faces show up on day one and on the day we hand you the keys."
-            />
-          </Reveal>
-          <div className="rgc-stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 24 }}>
-            {team.map(p => (
-              <div key={p.name}
-                   className="rgc-team-card"
-                   style={{
-                     background: 'var(--bg-ivory)',
-                     border: '1px solid var(--border-cream)',
-                     borderRadius: 16, overflow: 'hidden', cursor: 'default',
-                   }}>
-                <Photo src={p.img} aspect="4/5" style={{ borderRadius: 0 }}/>
-                <div style={{ padding: 24 }}>
-                  <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 22, color: 'var(--fg-1)' }}>{p.name}</div>
-                  <div style={{
-                    fontFamily: 'var(--font-sans)', fontSize: 12, letterSpacing: 0.3,
-                    textTransform: 'uppercase', color: 'var(--brand)', marginTop: 6,
-                  }}>{p.role}</div>
-                  <p style={{ fontFamily: 'var(--font-sans)', fontSize: 15, lineHeight: 1.60, color: 'var(--fg-2)', marginTop: 14 }}
-                     dangerouslySetInnerHTML={{ __html: p.bio }}/>
+      {/* CREW */}
+      <section className="rgc-sec">
+        <div className="rgc-wrap">
+          <Reveal><SectionHeader overline="The crew" title="One team." body="The same faces show up on day one and on the day we hand you the keys."/></Reveal>
+          <div className="rgc-stagger rgc-g2">
+            {TEAM.map(p => (
+              <div key={p.name} className="rgc-team-card" style={{ background:'var(--bg-ivory)', border:'1px solid var(--border-cream)', borderRadius:16, overflow:'hidden' }}>
+                <Photo src={p.img} aspect="4/5" style={{ borderRadius:0 }}/>
+                <div style={{ padding:'clamp(16px,3vw,24px)' }}>
+                  <div style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(18px,2.5vw,22px)', color:'var(--fg-1)' }}>{p.name}</div>
+                  <div style={{ fontFamily:'var(--font-sans)', fontSize:12, letterSpacing:0.3, textTransform:'uppercase', color:'var(--brand)', marginTop:6 }}>{p.role}</div>
+                  <p style={{ fontFamily:'var(--font-sans)', fontSize:15, lineHeight:1.60, color:'var(--fg-2)', marginTop:14 }} dangerouslySetInnerHTML={{ __html:p.bio }}/>
                 </div>
               </div>
             ))}
@@ -1048,105 +748,78 @@ function TeamPage({ onNavigate }) {
         </div>
       </section>
 
-      {/* Values strip */}
-      <section style={{ background: 'var(--bg-near-black)', color: 'var(--fg-on-dark)', padding: '120px 28px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-          <Reveal>
-            <SectionHeader dark overline="What we believe" title="Three things, in order." />
-          </Reveal>
-          <div className="rgc-stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 48 }}>
+      {/* VALUES */}
+      <section className="rgc-sec" style={{ background:'var(--bg-near-black)', color:'var(--fg-on-dark)' }}>
+        <div className="rgc-wrap">
+          <Reveal><SectionHeader dark overline="What we believe" title="Three things, in order."/></Reveal>
+          <div className="rgc-stagger rgc-g3">
             {[
-              { n: 'i.',  t: 'Honesty', b: 'We tell you what we know, what we don&rsquo;t, and what it will cost. No surprises at the end.' },
-              { n: 'ii.', t: 'Integrity', b: 'The work behind the drywall is built the same way as the work in front of it.' },
-              { n: 'iii.', t: 'Care', b: 'Twenty-five years in. Seven awards. Still on site every day.' },
+              { n:'i.',   t:'Honesty',   b:'We tell you what we know, what we don&rsquo;t, and what it will cost. No surprises at the end.' },
+              { n:'ii.',  t:'Integrity', b:'The work behind the drywall is built the same way as the work in front of it.' },
+              { n:'iii.', t:'Care',      b:'Twenty-five years in. Seven awards. Still on site every day.' },
             ].map(v => (
-              <div key={v.t} style={{ borderTop: '1px solid var(--border-dark)', paddingTop: 24 }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 14, color: 'var(--brand-coral)', letterSpacing: -0.32 }}>{v.n}</div>
-                <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 28, color: 'var(--fg-on-dark)', marginTop: 14, lineHeight: 1.20 }}>{v.t}</div>
-                <p style={{ fontFamily: 'var(--font-sans)', fontSize: 15, lineHeight: 1.60, color: 'var(--fg-on-dark-2)', marginTop: 14 }}
-                   dangerouslySetInnerHTML={{ __html: v.b }}/>
+              <div key={v.t} style={{ borderTop:'1px solid var(--border-dark)', paddingTop:24 }}>
+                <div style={{ fontFamily:'var(--font-mono)', fontSize:14, color:'var(--brand-coral)', letterSpacing:-0.32 }}>{v.n}</div>
+                <div style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(20px,2.5vw,28px)', color:'var(--fg-on-dark)', marginTop:14, lineHeight:1.20 }}>{v.t}</div>
+                <p style={{ fontFamily:'var(--font-sans)', fontSize:15, lineHeight:1.60, color:'var(--fg-on-dark-2)', marginTop:14 }} dangerouslySetInnerHTML={{ __html:v.b }}/>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <SubCTA
-        overline="Talk to Rob"
-        title="Tell us about your project."
-        body="A walk through the site and a sketch on paper is how we usually start."
-        ctaLabel="Contact"
-        onClick={() => onNavigate('contact')}
-      />
+      <SubCTA overline="Talk to Rob" title="Tell us about your project." body="A walk through the site and a sketch on paper is how we usually start." ctaLabel="Contact" onClick={() => onNavigate('contact')}/>
     </div>
   );
 }
 
-// ============================================================ PORTFOLIO ===
+// =========================================================== PORTFOLIO ========
 function PortfolioPage({ onNavigate }) {
   useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, []);
-
   const [filter, setFilter] = useState('All');
-  const filters = ['All', 'Custom homes', 'Kitchens', 'Bathrooms', 'Commercial'];
-
+  const filters = ['All','Custom homes','Kitchens','Bathrooms','Commercial'];
   const visible = filter === 'All' ? PROJECTS : PROJECTS.filter(p => p.cat === filter);
 
   return (
-    <div className="rgc-page" style={{ background: 'var(--bg-parchment)' }}>
-      {/* Hero */}
-      <section style={{ padding: '160px 28px 56px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto' }}>
+    <div className="rgc-page" style={{ background:'var(--bg-parchment)' }}>
+
+      {/* HERO */}
+      <section className="rgc-sec-hero">
+        <div className="rgc-wrap">
           <Reveal>
-            <div style={{
-              fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5,
-              textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 24,
-            }}>Portfolio</div>
-            <h1 style={{
-              fontFamily: 'var(--font-serif)', fontWeight: 500,
-              fontSize: 'clamp(48px, 6.4vw, 88px)', lineHeight: 1.05,
-              letterSpacing: '-0.01em', margin: 0,
-            }}>A few houses, a kitchen, and some hearths.</h1>
-            <p style={{
-              fontFamily: 'var(--font-sans)', fontSize: 19, lineHeight: 1.60,
-              color: 'var(--fg-2)', marginTop: 24, maxWidth: 620,
-            }}>Twenty-five years of work in the San Jacinto mountains. Custom homes, kitchens, baths, stonework, and the small commercial jobs that shape the village.</p>
+            <div className="rgc-overline" style={{ marginBottom:24 }}>Portfolio</div>
+            <h1 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(36px,6.4vw,88px)', lineHeight:1.05, letterSpacing:'-0.01em', margin:0 }}>A few houses, a kitchen, and some hearths.</h1>
+            <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(15px,2vw,19px)', lineHeight:1.60, color:'var(--fg-2)', marginTop:24, maxWidth:620 }}>Twenty-five years of work in the San Jacinto mountains. Custom homes, kitchens, baths, stonework, and the small commercial jobs that shape the village.</p>
           </Reveal>
         </div>
       </section>
 
-      {/* Filter bar */}
-      <section style={{ padding: '0 28px 40px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto', display: 'flex', flexWrap: 'wrap', gap: 8, borderBottom: '1px solid var(--border-cream)', paddingBottom: 24 }}>
+      {/* FILTER BAR */}
+      <section style={{ padding:'0 var(--ph) 40px' }}>
+        <div className="rgc-wrap" style={{ display:'flex', flexWrap:'wrap', gap:8, borderBottom:'1px solid var(--border-cream)', paddingBottom:24 }}>
           {filters.map(f => {
             const active = filter === f;
             return (
               <button key={f} onClick={() => setFilter(f)}
-                style={{
-                  fontFamily: 'var(--font-sans)', fontSize: 14, fontWeight: 500,
-                  background: active ? 'var(--bg-near-black)' : 'transparent',
-                  color: active ? 'var(--fg-on-dark)' : 'var(--fg-2)',
-                  border: '1px solid', borderColor: active ? 'var(--bg-near-black)' : 'var(--border-warm)',
-                  padding: '8px 14px', borderRadius: 999, cursor: 'pointer',
-                  transition: 'all 200ms cubic-bezier(0.32,0.72,0,1)',
-                }}>{f}</button>
+                style={{ fontFamily:'var(--font-sans)', fontSize:14, fontWeight:500, background: active ? 'var(--bg-near-black)' : 'transparent', color: active ? 'var(--fg-on-dark)' : 'var(--fg-2)', border:'1px solid', borderColor: active ? 'var(--bg-near-black)' : 'var(--border-warm)', padding:'10px 14px', borderRadius:999, cursor:'pointer', transition:'all 200ms', minHeight:44 }}>{f}</button>
             );
           })}
         </div>
       </section>
 
-      {/* Grid */}
-      <section style={{ padding: '0 28px 120px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-          <div key={filter} className="rgc-stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 24 }}>
+      {/* GRID */}
+      <section style={{ padding:'0 var(--ph) var(--sv)' }}>
+        <div className="rgc-wrap">
+          <div key={filter} className="rgc-stagger rgc-g3">
             {visible.map(p => (
-              <div key={p.id} style={{ cursor: 'pointer' }} onClick={() => onNavigate('project', p)}>
+              <div key={p.id} style={{ cursor:'pointer' }} onClick={() => onNavigate('project', p)}>
                 <Photo src={p.img} aspect="4/3" caption={p.title}/>
-                <div style={{ marginTop: 14, display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+                <div style={{ marginTop:14, display:'flex', justifyContent:'space-between', alignItems:'baseline' }}>
                   <div>
-                    <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--fg-2)' }}>{p.cat} · {p.year}</div>
-                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: 12, color: 'var(--fg-3)', letterSpacing: -0.32, marginTop: 4 }}>{p.sf}</div>
+                    <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--fg-2)' }}>{p.cat} · {p.year}</div>
+                    <div style={{ fontFamily:'var(--font-mono)', fontSize:12, color:'var(--fg-3)', letterSpacing:-0.32, marginTop:4 }}>{p.sf}</div>
                   </div>
-                  <div style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'var(--brand)' }}>View →</div>
+                  <div style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'var(--brand)' }}>View →</div>
                 </div>
               </div>
             ))}
@@ -1154,74 +827,48 @@ function PortfolioPage({ onNavigate }) {
         </div>
       </section>
 
-      {/* Awards strip */}
-      <section style={{ background: 'var(--bg-near-black)', color: 'var(--fg-on-dark)', padding: '120px 28px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-          <Reveal>
-            <SectionHeader dark overline="Recognition" title="Seven awards, twenty-five years." body="Industry recognition for craftsmanship across custom homes, stonework, and kitchen design."/>
-          </Reveal>
-          <div className="rgc-stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16 }}>
-            {[
-              'Custom home — 2023',
-              'Custom home — 2021',
-              'Kitchen design — 2020',
-              'Stonework — 2019',
-              'Custom home — 2018',
-              'Renovation — 2016',
-              'Outdoor space — 2014',
-            ].map(a => (
-              <div key={a} style={{
-                border: '1px solid var(--border-dark)', borderRadius: 12,
-                padding: 24, display: 'flex', flexDirection: 'column', gap: 12,
-              }}>
-                <i data-lucide="award" style={{ width: 24, height: 24, color: 'var(--brand-coral)' }}></i>
-                <div style={{ fontFamily: 'var(--font-serif)', fontSize: 18, color: 'var(--fg-on-dark)' }}>{a}</div>
+      {/* AWARDS */}
+      <section className="rgc-sec" style={{ background:'var(--bg-near-black)', color:'var(--fg-on-dark)' }}>
+        <div className="rgc-wrap">
+          <Reveal><SectionHeader dark overline="Recognition" title="Seven awards, twenty-five years." body="Industry recognition for craftsmanship across custom homes, stonework, and kitchen design."/></Reveal>
+          <div className="rgc-stagger rgc-g4">
+            {['Custom home — 2023','Custom home — 2021','Kitchen design — 2020','Stonework — 2019','Custom home — 2018','Renovation — 2016','Outdoor space — 2014'].map(a => (
+              <div key={a} style={{ border:'1px solid var(--border-dark)', borderRadius:12, padding:'clamp(16px,2.5vw,24px)', display:'flex', flexDirection:'column', gap:12 }}>
+                <i data-lucide="award" style={{ width:24, height:24, color:'var(--brand-coral)' }}></i>
+                <div style={{ fontFamily:'var(--font-serif)', fontSize:'clamp(14px,1.8vw,18px)', color:'var(--fg-on-dark)' }}>{a}</div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <SubCTA
-        overline="Like what you see?"
-        title="Let&rsquo;s build the next one together."
-        ctaLabel="Contact"
-        onClick={() => onNavigate('contact')}
-      />
+      <SubCTA overline="Like what you see?" title="Let&rsquo;s build the next one together." ctaLabel="Contact" onClick={() => onNavigate('contact')}/>
     </div>
   );
 }
 
-// ============================================================== PROCESS ==
+// ============================================================= PROCESS ========
 function ProcessPage({ onNavigate }) {
   useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, []);
 
   const steps = [
-    { n: '01', t: 'Conversation', b: 'We start at the kitchen table. A walk through the site, a sketch on paper, and a clear picture of what you want to build. No pressure, no pitch — just a conversation about whether we are the right fit.', icon: 'message-square' },
-    { n: '02', t: 'Plan & estimate', b: 'A milestone plan, a transparent estimate, and a schedule that respects mountain weather and lead times. You will see exactly what each phase costs, and what each line item buys.', icon: 'ruler' },
-    { n: '03', t: 'Drawings & permits', b: 'We coordinate with your architect and designer, or bring in ours. Drawings get reviewed, permits get pulled, and the build is ready before the first stake goes in.', icon: 'pencil-ruler' },
-    { n: '04', t: 'Build, carefully', b: 'From foundation to framing to the final brush stroke. We are on site, hands on the work, every day. Weekly walkthroughs keep you in the loop without crowding the work.', icon: 'hammer' },
-    { n: '05', t: 'Finish & handoff', b: 'Punch list, final clean, and the way the joints came together. We hand you the keys and stay in touch. A house should still feel new ten years from now.', icon: 'key-round' },
+    { n:'01', t:'Conversation',    b:'We start at the kitchen table. A walk through the site, a sketch on paper, and a clear picture of what you want to build. No pressure, no pitch — just a conversation about whether we are the right fit.', icon:'message-square' },
+    { n:'02', t:'Plan & estimate', b:'A milestone plan, a transparent estimate, and a schedule that respects mountain weather and lead times. You will see exactly what each phase costs, and what each line item buys.', icon:'ruler' },
+    { n:'03', t:'Drawings & permits',b:'We coordinate with your architect and designer, or bring in ours. Drawings get reviewed, permits get pulled, and the build is ready before the first stake goes in.', icon:'pencil-ruler' },
+    { n:'04', t:'Build, carefully', b:'From foundation to framing to the final brush stroke. We are on site, hands on the work, every day. Weekly walkthroughs keep you in the loop without crowding the work.', icon:'hammer' },
+    { n:'05', t:'Finish & handoff', b:'Punch list, final clean, and the way the joints came together. We hand you the keys and stay in touch. A house should still feel new ten years from now.', icon:'key-round' },
   ];
 
   return (
-    <div className="rgc-page" style={{ background: 'var(--bg-parchment)' }}>
-      <section style={{ padding: '160px 28px 80px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '1.1fr 0.9fr', gap: 64, alignItems: 'end' }}>
+    <div className="rgc-page" style={{ background:'var(--bg-parchment)' }}>
+
+      {/* HERO */}
+      <section className="rgc-sec-hero">
+        <div className="rgc-wrap rgc-g-hero">
           <Reveal>
-            <div style={{
-              fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5,
-              textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 24,
-            }}>Design process</div>
-            <h1 style={{
-              fontFamily: 'var(--font-serif)', fontWeight: 500,
-              fontSize: 'clamp(48px, 6.4vw, 88px)', lineHeight: 1.05,
-              letterSpacing: '-0.01em', margin: 0,
-            }}>From concept to completion, five honest steps.</h1>
-            <p style={{
-              fontFamily: 'var(--font-sans)', fontSize: 19, lineHeight: 1.60,
-              color: 'var(--fg-2)', marginTop: 24, maxWidth: 560,
-            }}>The way we work has not changed much in twenty-five years. We start small, plan carefully, and build one milestone at a time.</p>
+            <div className="rgc-overline" style={{ marginBottom:24 }}>Design process</div>
+            <h1 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(36px,6.4vw,88px)', lineHeight:1.05, letterSpacing:'-0.01em', margin:0 }}>From concept to completion, five honest steps.</h1>
+            <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(15px,2vw,19px)', lineHeight:1.60, color:'var(--fg-2)', marginTop:24, maxWidth:560 }}>The way we work has not changed much in twenty-five years. We start small, plan carefully, and build one milestone at a time.</p>
           </Reveal>
           <Reveal delay={120}>
             <Photo src="./rob-gray-design-process.png" aspect="4/5"/>
@@ -1229,26 +876,19 @@ function ProcessPage({ onNavigate }) {
         </div>
       </section>
 
-      {/* Steps */}
-      <section style={{ background: 'var(--bg-near-black)', color: 'var(--fg-on-dark)', padding: '120px 28px' }}>
-        <div style={{ maxWidth: 1080, margin: '0 auto' }}>
-          {steps.map((s, i) => (
-            <Reveal key={s.n} delay={i * 80}>
-              <div className="rgc-step" style={{
-                display: 'grid', gridTemplateColumns: '120px 60px 1fr', gap: 32,
-                paddingTop: 48, paddingBottom: 48,
-                borderTop: '1px solid var(--border-dark)',
-              }}>
-                <div className="rgc-step-num" style={{
-                  fontFamily: 'var(--font-mono)', fontSize: 16,
-                  color: 'var(--brand-coral)', letterSpacing: -0.32,
-                }}>{s.n}</div>
-                <div>
-                  <i data-lucide={s.icon} style={{ width: 28, height: 28, color: 'var(--fg-on-dark-2)' }}></i>
+      {/* STEPS */}
+      <section className="rgc-sec" style={{ background:'var(--bg-near-black)', color:'var(--fg-on-dark)' }}>
+        <div className="rgc-wrap-md">
+          {steps.map((s,i) => (
+            <Reveal key={s.n} delay={i*80}>
+              <div className="rgc-step rgc-g-step" style={{ paddingTop:48, paddingBottom:48, borderTop:'1px solid var(--border-dark)' }}>
+                <div className="rgc-step-num" style={{ fontFamily:'var(--font-mono)', fontSize:16, color:'var(--brand-coral)', letterSpacing:-0.32 }}>{s.n}</div>
+                <div className="rgc-step-icon">
+                  <i data-lucide={s.icon} style={{ width:28, height:28, color:'var(--fg-on-dark-2)' }}></i>
                 </div>
                 <div>
-                  <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 36, lineHeight: 1.20, color: 'var(--fg-on-dark)' }}>{s.t}</div>
-                  <p style={{ fontFamily: 'var(--font-sans)', fontSize: 17, lineHeight: 1.60, color: 'var(--fg-on-dark-2)', marginTop: 16, maxWidth: 620 }}>{s.b}</p>
+                  <div style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(22px,3vw,36px)', lineHeight:1.20, color:'var(--fg-on-dark)' }}>{s.t}</div>
+                  <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(14px,1.8vw,17px)', lineHeight:1.60, color:'var(--fg-on-dark-2)', marginTop:16, maxWidth:620 }}>{s.b}</p>
                 </div>
               </div>
             </Reveal>
@@ -1256,73 +896,50 @@ function ProcessPage({ onNavigate }) {
         </div>
       </section>
 
-      {/* Principles */}
-      <section style={{ padding: '120px 28px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-          <Reveal>
-            <SectionHeader overline="How we work" title="A few rules we don&rsquo;t break."/>
-          </Reveal>
-          <div className="rgc-stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 24 }}>
+      {/* PRINCIPLES */}
+      <section className="rgc-sec">
+        <div className="rgc-wrap">
+          <Reveal><SectionHeader overline="How we work" title="A few rules we don&rsquo;t break."/></Reveal>
+          <div className="rgc-stagger rgc-g3">
             {[
-              { t: 'A weekly walkthrough', b: 'Same day each week. You see the work; we see the questions. Decisions don&rsquo;t pile up.' },
-              { t: 'A transparent estimate', b: 'Line-by-line, with allowances called out. Surprises before construction, not during.' },
-              { t: 'Mountain-aware scheduling', b: 'We plan around weather, fire season, and lead times. Idyllwild has its rhythms; we build with them.' },
+              { t:'A weekly walkthrough',        b:'Same day each week. You see the work; we see the questions. Decisions don&rsquo;t pile up.' },
+              { t:'A transparent estimate',      b:'Line-by-line, with allowances called out. Surprises before construction, not during.' },
+              { t:'Mountain-aware scheduling',   b:'We plan around weather, fire season, and lead times. Idyllwild has its rhythms; we build with them.' },
             ].map(p => (
-              <div key={p.t} className="rgc-service-card" style={{
-                background: 'var(--bg-ivory)', border: '1px solid var(--border-cream)',
-                borderRadius: 16, padding: 28,
-              }}>
-                <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 22, lineHeight: 1.20, color: 'var(--fg-1)' }}>{p.t}</div>
-                <p style={{ fontFamily: 'var(--font-sans)', fontSize: 15, lineHeight: 1.60, color: 'var(--fg-2)', marginTop: 14 }}
-                   dangerouslySetInnerHTML={{ __html: p.b }}/>
+              <div key={p.t} className="rgc-service-card" style={{ background:'var(--bg-ivory)', border:'1px solid var(--border-cream)', borderRadius:16, padding:'clamp(18px,3vw,28px)' }}>
+                <div style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(17px,2vw,22px)', lineHeight:1.20, color:'var(--fg-1)' }}>{p.t}</div>
+                <p style={{ fontFamily:'var(--font-sans)', fontSize:15, lineHeight:1.60, color:'var(--fg-2)', marginTop:14 }} dangerouslySetInnerHTML={{ __html:p.b }}/>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <SubCTA
-        overline="Ready when you are"
-        title="Let&rsquo;s walk the site."
-        body="Tell us where the project is and what you&rsquo;re thinking. We&rsquo;ll find a morning to come see it."
-        ctaLabel="Contact"
-        onClick={() => onNavigate('contact')}
-      />
+      <SubCTA overline="Ready when you are" title="Let&rsquo;s walk the site." body="Tell us where the project is and what you&rsquo;re thinking. We&rsquo;ll find a morning to come see it." ctaLabel="Contact" onClick={() => onNavigate('contact')}/>
     </div>
   );
 }
 
-// ============================================================== CONTACT ==
+// ============================================================= CONTACT ========
 function ContactPage({ onNavigate }) {
   useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, []);
-
   const [sent, setSent] = useState(false);
-  const [form, setForm] = useState({ name: '', email: '', location: '', kind: 'Custom home', notes: '' });
-  const update = (k, v) => setForm(f => ({ ...f, [k]: v }));
+  const [form, setForm] = useState({ name:'', email:'', location:'', kind:'Custom home', notes:'' });
+  const update = (k,v) => setForm(f => ({ ...f, [k]:v }));
 
   return (
-    <div className="rgc-page" style={{ background: 'var(--bg-parchment)' }}>
-      <section style={{ padding: '160px 28px 120px' }}>
-        <div style={{ maxWidth: 1280, margin: '0 auto', display: 'grid', gridTemplateColumns: '1fr 1.2fr', gap: 64 }}>
+    <div className="rgc-page" style={{ background:'var(--bg-parchment)' }}>
+      <section className="rgc-sec" style={{ paddingTop:'clamp(100px,15vw,160px)' }}>
+        <div className="rgc-wrap rgc-g-ctc">
           <Reveal>
             <div>
-              <div style={{
-                fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5,
-                textTransform: 'uppercase', color: 'var(--fg-3)', marginBottom: 24,
-              }}>Contact</div>
-              <h1 style={{
-                fontFamily: 'var(--font-serif)', fontWeight: 500,
-                fontSize: 'clamp(48px, 6vw, 80px)', lineHeight: 1.05,
-                letterSpacing: '-0.01em', margin: 0,
-              }}>Tell us about your project.</h1>
-              <p style={{ fontFamily: 'var(--font-sans)', fontSize: 19, lineHeight: 1.60, color: 'var(--fg-2)', marginTop: 24, maxWidth: 480 }}>
-                A few sentences are enough. We read everything that comes in and reply within two business days.
-              </p>
-
-              <div style={{ marginTop: 56, display: 'flex', flexDirection: 'column', gap: 24 }}>
-                <ContactRow icon="phone" label="Phone"   value="951.659.3307" href="tel:9516593307"/>
-                <ContactRow icon="mail"  label="Email"   value="rob@robgrayconstruction.com" href="mailto:rob@robgrayconstruction.com"/>
-                <ContactRow icon="map-pin" label="Address" value={(<>PO Box 3227<br/>Idyllwild, CA 92549</>)}/>
+              <div className="rgc-overline" style={{ marginBottom:24 }}>Contact</div>
+              <h1 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(36px,6vw,80px)', lineHeight:1.05, letterSpacing:'-0.01em', margin:0 }}>Tell us about your project.</h1>
+              <p style={{ fontFamily:'var(--font-sans)', fontSize:'clamp(15px,2vw,19px)', lineHeight:1.60, color:'var(--fg-2)', marginTop:24, maxWidth:480 }}>A few sentences are enough. We read everything that comes in and reply within two business days.</p>
+              <div style={{ marginTop:56, display:'flex', flexDirection:'column', gap:24 }}>
+                <ContactRow icon="phone"       label="Phone"   value="951.659.3307"            href="tel:9516593307"/>
+                <ContactRow icon="mail"        label="Email"   value="rob@robgrayconstruction.com" href="mailto:rob@robgrayconstruction.com"/>
+                <ContactRow icon="map-pin"     label="Address" value={<>PO Box 3227<br/>Idyllwild, CA 92549</>}/>
                 <ContactRow icon="badge-check" label="License" value="Lic. B586585"/>
               </div>
             </div>
@@ -1330,67 +947,43 @@ function ContactPage({ onNavigate }) {
 
           <Reveal delay={120}>
             <form onSubmit={e => { e.preventDefault(); setSent(true); }}
-              style={{
-                background: 'var(--bg-ivory)',
-                border: '1px solid var(--border-cream)',
-                borderRadius: 32, padding: 48,
-                boxShadow: '0 4px 24px rgba(0,0,0,0.05)',
-              }}>
+              style={{ background:'var(--bg-ivory)', border:'1px solid var(--border-cream)', borderRadius:32, padding:'clamp(24px,5vw,48px)', boxShadow:'0 4px 24px rgba(0,0,0,0.05)' }}>
               {sent ? (
-                <div style={{ textAlign: 'center', padding: '60px 0' }} className="rgc-fade-up">
-                  <i data-lucide="check-circle-2" style={{ width: 40, height: 40, color: 'var(--brand)' }}></i>
-                  <div style={{ fontFamily: 'var(--font-serif)', fontWeight: 500, fontSize: 36, color: 'var(--fg-1)', lineHeight: 1.20, marginTop: 20 }}>Thank you.</div>
-                  <div style={{ fontFamily: 'var(--font-sans)', fontSize: 16, color: 'var(--fg-2)', marginTop: 12 }}>We&rsquo;ll be in touch within two business days.</div>
+                <div style={{ textAlign:'center', padding:'60px 0' }} className="rgc-fade-up">
+                  <i data-lucide="check-circle-2" style={{ width:40, height:40, color:'var(--brand)' }}></i>
+                  <div style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(26px,3.5vw,36px)', color:'var(--fg-1)', lineHeight:1.20, marginTop:20 }}>Thank you.</div>
+                  <div style={{ fontFamily:'var(--font-sans)', fontSize:16, color:'var(--fg-2)', marginTop:12 }}>We&rsquo;ll be in touch within two business days.</div>
                 </div>
               ) : (
                 <>
-                  <Field label="Name"             value={form.name}     onChange={v => update('name', v)}     placeholder="Jane Carpenter"/>
-                  <Field label="Email"            value={form.email}    onChange={v => update('email', v)}    placeholder="jane@example.com" type="email"/>
-                  <Field label="Project location" value={form.location} onChange={v => update('location', v)} placeholder="Idyllwild, CA"/>
-
-                  <div style={{ marginTop: 18 }}>
+                  <Field label="Name"             value={form.name}     onChange={v => update('name',v)}     placeholder="Jane Carpenter"/>
+                  <Field label="Email"            value={form.email}    onChange={v => update('email',v)}    placeholder="jane@example.com" type="email"/>
+                  <Field label="Project location" value={form.location} onChange={v => update('location',v)} placeholder="Idyllwild, CA"/>
+                  <div style={{ marginTop:18 }}>
                     <Label>Project type</Label>
-                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 8 }}>
+                    <div style={{ display:'flex', flexWrap:'wrap', gap:8, marginTop:8 }}>
                       {['Custom home','Kitchen','Bathroom','Stonework','Outdoor','Commercial','Other'].map(k => {
                         const active = form.kind === k;
                         return (
-                          <button type="button" key={k} onClick={() => update('kind', k)}
-                            style={{
-                              fontFamily: 'var(--font-sans)', fontSize: 13, fontWeight: 500,
-                              background: active ? 'var(--bg-near-black)' : 'transparent',
-                              color: active ? 'var(--fg-on-dark)' : 'var(--fg-2)',
-                              border: '1px solid', borderColor: active ? 'var(--bg-near-black)' : 'var(--border-warm)',
-                              padding: '8px 14px', borderRadius: 999, cursor: 'pointer',
-                              transition: 'all 200ms cubic-bezier(0.32,0.72,0,1)',
-                            }}>{k}</button>
+                          <button type="button" key={k} onClick={() => update('kind',k)}
+                            style={{ fontFamily:'var(--font-sans)', fontSize:13, fontWeight:500, background: active ? 'var(--bg-near-black)' : 'transparent', color: active ? 'var(--fg-on-dark)' : 'var(--fg-2)', border:'1px solid', borderColor: active ? 'var(--bg-near-black)' : 'var(--border-warm)', padding:'10px 14px', borderRadius:999, cursor:'pointer', transition:'all 200ms', minHeight:44 }}>{k}</button>
                         );
                       })}
                     </div>
                   </div>
-
-                  <div style={{ marginTop: 18 }}>
+                  <div style={{ marginTop:18 }}>
                     <Label>Project notes</Label>
-                    <textarea rows="5" value={form.notes} onChange={e => update('notes', e.target.value)}
-                      placeholder="A few sentences about what you&rsquo;re thinking…"
-                      className="rgc-input"
-                      style={{ resize: 'vertical', marginTop: 8 }}/>
+                    <textarea rows="5" value={form.notes} onChange={e => update('notes',e.target.value)}
+                      placeholder="A few sentences about what you're thinking…"
+                      className="rgc-input" style={{ resize:'vertical', marginTop:8 }}/>
                   </div>
-
-                  <button type="submit"
-                    className="rgc-cta-pill"
-                    style={{
-                      marginTop: 28, fontFamily: 'var(--font-sans)', fontWeight: 500, fontSize: 16,
-                      background: 'var(--brand)', color: 'var(--fg-on-dark)',
-                      border: 0, padding: '16px 26px', borderRadius: 999,
-                      boxShadow: '0 0 0 1px var(--brand)', cursor: 'pointer',
-                      display: 'inline-flex', alignItems: 'center', gap: 10,
-                    }}>
+                  <button type="submit" className="rgc-cta-pill"
+                    style={{ marginTop:28, fontFamily:'var(--font-sans)', fontWeight:500, fontSize:16, background:'var(--brand)', color:'var(--fg-on-dark)', border:0, padding:'16px 26px', borderRadius:999, boxShadow:'0 0 0 1px var(--brand)', cursor:'pointer', display:'inline-flex', alignItems:'center', gap:10, minHeight:44 }}>
                     Send to Rob
-                    <i data-lucide="arrow-right" style={{ width: 16, height: 16 }}></i>
+                    <i data-lucide="arrow-right" style={{ width:16, height:16 }}></i>
                   </button>
-
-                  <div style={{ fontFamily: 'var(--font-sans)', fontSize: 12, color: 'var(--fg-3)', marginTop: 18, lineHeight: 1.60 }}>
-                    Or call <a href="tel:9516593307" style={{ color: 'var(--brand)', textDecoration: 'none' }}>951.659.3307</a> — we pick up on weekdays.
+                  <div style={{ fontFamily:'var(--font-sans)', fontSize:12, color:'var(--fg-3)', marginTop:18, lineHeight:1.60 }}>
+                    Or call <a href="tel:9516593307" style={{ color:'var(--brand)' }}>951.659.3307</a> — we pick up on weekdays.
                   </div>
                 </>
               )}
@@ -1403,57 +996,43 @@ function ContactPage({ onNavigate }) {
 }
 
 function Label({ children }) {
-  return <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: 'var(--fg-3)' }}>{children}</div>;
+  return <div className="rgc-overline">{children}</div>;
 }
-
-function Field({ label, value, onChange, placeholder, type = 'text' }) {
+function Field({ label, value, onChange, placeholder, type='text' }) {
   return (
-    <div style={{ marginTop: 18 }}>
+    <div style={{ marginTop:18 }}>
       <Label>{label}</Label>
-      <input type={type} value={value} onChange={e => onChange(e.target.value)}
-        placeholder={placeholder} className="rgc-input" style={{ marginTop: 8 }}/>
+      <input type={type} value={value} onChange={e => onChange(e.target.value)} placeholder={placeholder} className="rgc-input" style={{ marginTop:8 }}/>
     </div>
   );
 }
-
 function ContactRow({ icon, label, value, href }) {
   const Tag = href ? 'a' : 'div';
   return (
-    <Tag href={href} style={{
-      display: 'grid', gridTemplateColumns: '40px 1fr', gap: 16, alignItems: 'start',
-      textDecoration: 'none', color: 'inherit',
-      borderTop: '1px solid var(--border-cream)', paddingTop: 18,
-    }}>
-      <div style={{
-        width: 40, height: 40, borderRadius: 999,
-        background: 'var(--bg-ivory)', border: '1px solid var(--border-cream)',
-        display: 'flex', alignItems: 'center', justifyContent: 'center',
-      }}>
-        <i data-lucide={icon} style={{ width: 18, height: 18, color: 'var(--brand)' }}></i>
+    <Tag href={href} style={{ display:'grid', gridTemplateColumns:'40px 1fr', gap:16, alignItems:'start', textDecoration:'none', color:'inherit', borderTop:'1px solid var(--border-cream)', paddingTop:18 }}>
+      <div style={{ width:40, height:40, borderRadius:999, background:'var(--bg-ivory)', border:'1px solid var(--border-cream)', display:'flex', alignItems:'center', justifyContent:'center' }}>
+        <i data-lucide={icon} style={{ width:18, height:18, color:'var(--brand)' }}></i>
       </div>
       <div>
-        <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: 'var(--fg-3)' }}>{label}</div>
-        <div style={{ fontFamily: 'var(--font-serif)', fontSize: 19, color: 'var(--fg-1)', marginTop: 4, lineHeight: 1.40 }}>{value}</div>
+        <div className="rgc-overline">{label}</div>
+        <div style={{ fontFamily:'var(--font-serif)', fontSize:'clamp(15px,2vw,19px)', color:'var(--fg-1)', marginTop:4, lineHeight:1.40 }}>{value}</div>
       </div>
     </Tag>
   );
 }
 
-// ============================================================== PROJECT DETAIL ==
+// ======================================================= PROJECT DETAIL =======
 function ProjectDetailPage({ project, onNavigate }) {
   const [lightbox, setLightbox] = useState(null);
   const [lightboxIdx, setLightboxIdx] = useState(0);
-
-  useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, []);
   useEffect(() => { if (window.lucide) window.lucide.createIcons(); }, [lightbox]);
 
-  const gallery = project.gallery || [project.img];
-  const heroImg = gallery[0];
+  const gallery  = project.gallery || [project.img];
+  const heroImg  = gallery[0];
   const gridImgs = gallery.slice(1);
-
-  const idx = PROJECTS.findIndex(p => p.id === project.id);
-  const prev = PROJECTS[idx - 1] || null;
-  const next = PROJECTS[idx + 1] || null;
+  const idx  = PROJECTS.findIndex(p => p.id === project.id);
+  const prev = PROJECTS[idx-1] || null;
+  const next = PROJECTS[idx+1] || null;
 
   const openLightbox = (i) => { setLightboxIdx(i); setLightbox(gridImgs[i]); };
   const moveLightbox = (dir) => {
@@ -1462,231 +1041,124 @@ function ProjectDetailPage({ project, onNavigate }) {
   };
 
   return (
-    <div className="rgc-page" style={{ background: 'var(--bg-parchment)' }}>
+    <div className="rgc-page" style={{ background:'var(--bg-parchment)' }}>
 
-      {/* ---- Hero ---- */}
-      <section style={{ position: 'relative', height: '80vh', minHeight: 480, overflow: 'hidden' }}>
-        <img src={heroImg} alt={project.title} style={{
-          width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center',
-        }}/>
-        <div style={{
-          position: 'absolute', inset: 0,
-          background: 'linear-gradient(180deg, rgba(20,20,19,0.18) 0%, rgba(20,20,19,0.72) 100%)',
-        }}/>
-        <div style={{
-          position: 'absolute', bottom: 56, left: 0, right: 0,
-          maxWidth: 1280, margin: '0 auto', padding: '0 28px',
-          color: 'var(--fg-on-dark)',
-        }}>
-          <div style={{ fontFamily: 'var(--font-sans)', fontSize: 10, letterSpacing: 0.6, textTransform: 'uppercase', color: 'rgba(245,244,237,0.72)', marginBottom: 14 }}>{project.cat}</div>
-          <h1 style={{
-            fontFamily: 'var(--font-serif)', fontWeight: 500,
-            fontSize: 'clamp(40px, 5.5vw, 80px)', lineHeight: 1.05,
-            letterSpacing: '-0.01em', margin: 0,
-          }}>{project.title}</h1>
-          <div style={{ display: 'flex', gap: 28, marginTop: 16, flexWrap: 'wrap' }}>
-            <span style={{ fontFamily: 'var(--font-sans)', fontSize: 15, color: 'rgba(245,244,237,0.80)' }}>{project.year}</span>
-            {project.sf && project.sf !== '—' && (
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: 14, color: 'rgba(245,244,237,0.72)' }}>{project.sf}</span>
-            )}
-            {gallery.length > 1 && (
-              <span style={{ fontFamily: 'var(--font-sans)', fontSize: 14, color: 'rgba(245,244,237,0.60)' }}>{gallery.length} photos</span>
-            )}
+      {/* HERO */}
+      <section style={{ position:'relative', height:'80vh', minHeight:360, overflow:'hidden' }}>
+        <img src={heroImg} alt={project.title} style={{ width:'100%', height:'100%', objectFit:'cover', objectPosition:'center' }}/>
+        <div style={{ position:'absolute', inset:0, background:'linear-gradient(180deg,rgba(20,20,19,0.18) 0%,rgba(20,20,19,0.72) 100%)' }}/>
+        <div style={{ position:'absolute', bottom:'clamp(32px,5vw,56px)', left:0, right:0, maxWidth:1280, margin:'0 auto', padding:'0 var(--ph)', color:'var(--fg-on-dark)' }}>
+          <div style={{ fontFamily:'var(--font-sans)', fontSize:10, letterSpacing:0.6, textTransform:'uppercase', color:'rgba(245,244,237,0.72)', marginBottom:14 }}>{project.cat}</div>
+          <h1 style={{ fontFamily:'var(--font-serif)', fontWeight:500, fontSize:'clamp(30px,5.5vw,80px)', lineHeight:1.05, letterSpacing:'-0.01em', margin:0 }}>{project.title}</h1>
+          <div style={{ display:'flex', gap:28, marginTop:16, flexWrap:'wrap' }}>
+            <span style={{ fontFamily:'var(--font-sans)', fontSize:15, color:'rgba(245,244,237,0.80)' }}>{project.year}</span>
+            {project.sf && project.sf !== '—' && <span style={{ fontFamily:'var(--font-mono)', fontSize:14, color:'rgba(245,244,237,0.72)' }}>{project.sf}</span>}
+            {gallery.length > 1 && <span style={{ fontFamily:'var(--font-sans)', fontSize:14, color:'rgba(245,244,237,0.60)' }}>{gallery.length} photos</span>}
           </div>
         </div>
       </section>
 
-      {/* ---- Back + prev/next nav ---- */}
-      <section style={{ borderBottom: '1px solid var(--border-cream)' }}>
-        <div style={{
-          maxWidth: 1280, margin: '0 auto', padding: '24px 28px',
-          display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-        }}>
-          <button onClick={() => onNavigate('portfolio')} style={{
-            fontFamily: 'var(--font-sans)', fontSize: 14, fontWeight: 500,
-            background: 'none', border: 0, padding: 0, cursor: 'pointer',
-            color: 'var(--fg-2)', display: 'inline-flex', alignItems: 'center', gap: 8,
-          }}>
-            <i data-lucide="arrow-left" style={{ width: 15, height: 15 }}></i>
-            All projects
+      {/* NAV BAR */}
+      <section style={{ borderBottom:'1px solid var(--border-cream)' }}>
+        <div className="rgc-wrap" style={{ padding:'24px var(--ph)', display:'flex', justifyContent:'space-between', alignItems:'center', flexWrap:'wrap', gap:12 }}>
+          <button onClick={() => onNavigate('portfolio')} style={{ fontFamily:'var(--font-sans)', fontSize:14, fontWeight:500, background:'none', border:0, padding:0, cursor:'pointer', color:'var(--fg-2)', display:'inline-flex', alignItems:'center', gap:8, minHeight:44 }}>
+            <i data-lucide="arrow-left" style={{ width:15, height:15 }}></i>All projects
           </button>
-          <div style={{ display: 'flex', gap: 32 }}>
-            {prev && (
-              <button onClick={() => onNavigate('project', prev)} style={{
-                fontFamily: 'var(--font-sans)', fontSize: 13, color: 'var(--fg-3)',
-                background: 'none', border: 0, padding: 0, cursor: 'pointer',
-                display: 'inline-flex', alignItems: 'center', gap: 6,
-              }}>
-                <i data-lucide="chevron-left" style={{ width: 14, height: 14 }}></i>
-                {prev.title}
-              </button>
-            )}
-            {next && (
-              <button onClick={() => onNavigate('project', next)} style={{
-                fontFamily: 'var(--font-sans)', fontSize: 13, color: 'var(--fg-3)',
-                background: 'none', border: 0, padding: 0, cursor: 'pointer',
-                display: 'inline-flex', alignItems: 'center', gap: 6,
-              }}>
-                {next.title}
-                <i data-lucide="chevron-right" style={{ width: 14, height: 14 }}></i>
-              </button>
-            )}
+          <div style={{ display:'flex', gap:clamp(16,32) }}>
+            {prev && <button onClick={() => onNavigate('project',prev)} style={{ fontFamily:'var(--font-sans)', fontSize:13, color:'var(--fg-3)', background:'none', border:0, padding:0, cursor:'pointer', display:'inline-flex', alignItems:'center', gap:6, minHeight:44 }}><i data-lucide="chevron-left" style={{ width:14, height:14 }}></i>{prev.title}</button>}
+            {next && <button onClick={() => onNavigate('project',next)} style={{ fontFamily:'var(--font-sans)', fontSize:13, color:'var(--fg-3)', background:'none', border:0, padding:0, cursor:'pointer', display:'inline-flex', alignItems:'center', gap:6, minHeight:44 }}>{next.title}<i data-lucide="chevron-right" style={{ width:14, height:14 }}></i></button>}
           </div>
         </div>
       </section>
 
-      {/* ---- Description ---- */}
+      {/* DESCRIPTION */}
       {project.description && (
         <Reveal>
-          <section style={{ padding: '72px 28px 56px' }}>
-            <div style={{ maxWidth: 760, margin: '0 auto' }}>
-              <p style={{
-                fontFamily: 'var(--font-serif)', fontSize: 23, lineHeight: 1.55,
-                color: 'var(--fg-1)', margin: 0,
-              }}>{project.description}</p>
+          <section style={{ padding:'clamp(40px,7vw,72px) var(--ph) clamp(32px,5vw,56px)' }}>
+            <div className="rgc-wrap-xs">
+              <p style={{ fontFamily:'var(--font-serif)', fontSize:'clamp(17px,2.5vw,23px)', lineHeight:1.55, color:'var(--fg-1)', margin:0 }}>{project.description}</p>
             </div>
           </section>
         </Reveal>
       )}
 
-      {/* ---- Photo grid ---- */}
+      {/* PHOTO GRID */}
       {gridImgs.length > 0 && (
-        <section style={{ padding: '0 28px 120px' }}>
-          <div style={{ maxWidth: 1280, margin: '0 auto' }}>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10 }}>
-              {gridImgs.map((url, i) => (
-                <Reveal key={i} delay={(i % 3) * 60}>
-                  <div
-                    className="rgc-img-card"
-                    onClick={() => openLightbox(i)}
-                    style={{ cursor: 'zoom-in', aspectRatio: '3/2', overflow: 'hidden', borderRadius: 10, position: 'relative' }}
-                  >
-                    <img src={url} alt="" className="rgc-img-card-img" style={{
-                      width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center', display: 'block',
-                    }}/>
-                    <div className="rgc-img-card-veil"/>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
+        <section style={{ padding:'0 var(--ph) var(--sv)' }}>
+          <div className="rgc-wrap rgc-g-photos">
+            {gridImgs.map((url,i) => (
+              <Reveal key={i} delay={(i%3)*60}>
+                <div className="rgc-img-card" onClick={() => openLightbox(i)}
+                  style={{ cursor:'zoom-in', aspectRatio:'3/2', overflow:'hidden', borderRadius:10, position:'relative' }}>
+                  <img src={url} alt="" className="rgc-img-card-img" style={{ width:'100%', height:'100%', objectFit:'cover', objectPosition:'center', display:'block' }}/>
+                  <div className="rgc-img-card-veil"/>
+                </div>
+              </Reveal>
+            ))}
           </div>
         </section>
       )}
 
-      {/* ---- Lightbox ---- */}
+      {/* LIGHTBOX */}
       {lightbox && (
-        <div
-          onClick={() => setLightbox(null)}
-          style={{
-            position: 'fixed', inset: 0, zIndex: 200,
-            background: 'rgba(14,14,13,0.94)',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            padding: 24,
-          }}
-        >
-          <img
-            src={lightbox} alt=""
-            onClick={e => e.stopPropagation()}
-            style={{ maxWidth: '90vw', maxHeight: '88vh', objectFit: 'contain', borderRadius: 4, cursor: 'default' }}
-          />
-          {/* close */}
-          <button onClick={() => setLightbox(null)} style={{
-            position: 'fixed', top: 20, right: 20, width: 40, height: 40,
-            background: 'rgba(245,244,237,0.10)', border: 0, borderRadius: 999,
-            color: 'var(--fg-on-dark)', cursor: 'pointer',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-          }}>
-            <i data-lucide="x" style={{ width: 18, height: 18 }}></i>
+        <div onClick={() => setLightbox(null)} style={{ position:'fixed', inset:0, zIndex:200, background:'rgba(14,14,13,0.94)', display:'flex', alignItems:'center', justifyContent:'center', padding:24 }}>
+          <img src={lightbox} alt="" onClick={e => e.stopPropagation()} style={{ maxWidth:'90vw', maxHeight:'88vh', objectFit:'contain', borderRadius:4, cursor:'default' }}/>
+          <button onClick={() => setLightbox(null)} style={{ position:'fixed', top:20, right:20, width:44, height:44, background:'rgba(245,244,237,0.10)', border:0, borderRadius:999, color:'var(--fg-on-dark)', cursor:'pointer', display:'flex', alignItems:'center', justifyContent:'center' }}>
+            <i data-lucide="x" style={{ width:18, height:18 }}></i>
           </button>
-          {/* prev */}
-          {gridImgs.length > 1 && (
-            <button onClick={e => { e.stopPropagation(); moveLightbox(-1); }} style={{
-              position: 'fixed', left: 20, top: '50%', transform: 'translateY(-50%)',
-              width: 44, height: 44, background: 'rgba(245,244,237,0.10)', border: 0,
-              borderRadius: 999, color: 'var(--fg-on-dark)', cursor: 'pointer',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-            }}>
-              <i data-lucide="chevron-left" style={{ width: 20, height: 20 }}></i>
+          {gridImgs.length > 1 && <>
+            <button onClick={e => { e.stopPropagation(); moveLightbox(-1); }} style={{ position:'fixed', left:20, top:'50%', transform:'translateY(-50%)', width:44, height:44, background:'rgba(245,244,237,0.10)', border:0, borderRadius:999, color:'var(--fg-on-dark)', cursor:'pointer', display:'flex', alignItems:'center', justifyContent:'center' }}>
+              <i data-lucide="chevron-left" style={{ width:20, height:20 }}></i>
             </button>
-          )}
-          {/* next */}
-          {gridImgs.length > 1 && (
-            <button onClick={e => { e.stopPropagation(); moveLightbox(1); }} style={{
-              position: 'fixed', right: 20, top: '50%', transform: 'translateY(-50%)',
-              width: 44, height: 44, background: 'rgba(245,244,237,0.10)', border: 0,
-              borderRadius: 999, color: 'var(--fg-on-dark)', cursor: 'pointer',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-            }}>
-              <i data-lucide="chevron-right" style={{ width: 20, height: 20 }}></i>
+            <button onClick={e => { e.stopPropagation(); moveLightbox(1); }} style={{ position:'fixed', right:20, top:'50%', transform:'translateY(-50%)', width:44, height:44, background:'rgba(245,244,237,0.10)', border:0, borderRadius:999, color:'var(--fg-on-dark)', cursor:'pointer', display:'flex', alignItems:'center', justifyContent:'center' }}>
+              <i data-lucide="chevron-right" style={{ width:20, height:20 }}></i>
             </button>
-          )}
-          {/* counter */}
-          <div style={{
-            position: 'fixed', bottom: 20, left: '50%', transform: 'translateX(-50%)',
-            fontFamily: 'var(--font-mono)', fontSize: 12, color: 'rgba(245,244,237,0.50)',
-            letterSpacing: 0.5,
-          }}>{lightboxIdx + 1} / {gridImgs.length}</div>
+          </>}
+          <div style={{ position:'fixed', bottom:20, left:'50%', transform:'translateX(-50%)', fontFamily:'var(--font-mono)', fontSize:12, color:'rgba(245,244,237,0.50)', letterSpacing:0.5 }}>{lightboxIdx+1} / {gridImgs.length}</div>
         </div>
       )}
 
-      <SubCTA
-        overline="Like what you see?"
-        title="Let&rsquo;s build the next one together."
-        ctaLabel="Contact"
-        onClick={() => onNavigate('contact')}
-      />
+      <SubCTA overline="Like what you see?" title="Let&rsquo;s build the next one together." ctaLabel="Contact" onClick={() => onNavigate('contact')}/>
     </div>
   );
 }
 
-window.HomePage = HomePage;
-window.TeamPage = TeamPage;
-window.PortfolioPage = PortfolioPage;
-window.ProjectDetailPage = ProjectDetailPage;
-window.ProcessPage = ProcessPage;
-window.ContactPage = ContactPage;
-
-// ============================================================================
-// Rob Gray Construction — App
-// ============================================================================
+// ================================================================ APP =========
 function App() {
-  const [page, setPage] = React.useState('home');
-  const [selectedProject, setSelectedProject] = React.useState(null);
-  const [transitionKey, setTransitionKey] = React.useState(0);
+  const [page, setPage] = useState('home');
+  const [selectedProject, setSelectedProject] = useState(null);
+  const [transitionKey, setTransitionKey] = useState(0);
 
-  const navigate = (id, project = null) => {
-    if (id === page && !project) {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      return;
-    }
+  const navigate = (id, project=null) => {
+    if (id === page && !project) { window.scrollTo({ top:0, behavior:'smooth' }); return; }
     setPage(id);
     if (project) setSelectedProject(project);
-    setTransitionKey(k => k + 1);
+    setTransitionKey(k => k+1);
   };
 
-  React.useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'auto' });
+  useEffect(() => {
+    window.scrollTo({ top:0, behavior:'auto' });
     if (window.lucide) window.lucide.createIcons();
     const t1 = setTimeout(() => window.lucide && window.lucide.createIcons(), 60);
     const t2 = setTimeout(() => window.lucide && window.lucide.createIcons(), 600);
     return () => { clearTimeout(t1); clearTimeout(t2); };
   }, [page, selectedProject]);
 
-  React.useEffect(() => {
+  useEffect(() => {
     const i = setInterval(() => window.lucide && window.lucide.createIcons(), 800);
     return () => clearInterval(i);
   }, []);
 
   return (
-    <div data-screen-label={`Rob Gray Construction · ${page}`}>
-      <Nav onNavigate={navigate} current={page} transparent={page === 'home'}/>
+    <div>
+      <Nav onNavigate={navigate} current={page} transparent={page==='home'}/>
       <div key={transitionKey}>
-        {page === 'home'      && <HomePage      onNavigate={navigate}/>}
-        {page === 'team'      && <TeamPage      onNavigate={navigate}/>}
-        {page === 'portfolio' && <PortfolioPage onNavigate={navigate}/>}
-        {page === 'project'   && selectedProject && <ProjectDetailPage project={selectedProject} onNavigate={navigate}/>}
-        {page === 'process'   && <ProcessPage   onNavigate={navigate}/>}
-        {page === 'contact'   && <ContactPage   onNavigate={navigate}/>}
+        {page==='home'      && <HomePage      onNavigate={navigate}/>}
+        {page==='team'      && <TeamPage      onNavigate={navigate}/>}
+        {page==='portfolio' && <PortfolioPage onNavigate={navigate}/>}
+        {page==='project'   && selectedProject && <ProjectDetailPage project={selectedProject} onNavigate={navigate}/>}
+        {page==='process'   && <ProcessPage   onNavigate={navigate}/>}
+        {page==='contact'   && <ContactPage   onNavigate={navigate}/>}
       </div>
       <Footer onNavigate={navigate}/>
     </div>
@@ -1694,7 +1166,6 @@ function App() {
 }
 
 ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
-
 </script>
 </body>
 </html>
